@@ -3,33 +3,6 @@
     "timestamp": "2026-10-03T07:32:26.762Z",
     "midPrice": 84613.85,
     "side": "ASK",
-    "price": 84638,
-    "qty": 10.171,
-    "notionalUsd": 860853.098,
-    "distPct": 0.02854142672859606
-  },
-  {
-    "timestamp": "2026-10-03T07:32:26.762Z",
-    "midPrice": 84613.85,
-    "side": "ASK",
-    "price": 84651,
-    "qty": 5.953,
-    "notionalUsd": 503927.40300000005,
-    "distPct": 0.043905341737781906
-  },
-  {
-    "timestamp": "2026-10-03T07:32:26.762Z",
-    "midPrice": 84613.85,
-    "side": "ASK",
-    "price": 84656.8,
-    "qty": 8.685,
-    "notionalUsd": 735244.3080000001,
-    "distPct": 0.05076001151111442
-  },
-  {
-    "timestamp": "2026-10-03T07:32:26.762Z",
-    "midPrice": 84613.85,
-    "side": "ASK",
     "price": 84666,
     "qty": 9.103,
     "notionalUsd": 770714.598,
@@ -179998,5 +179971,32 @@
     "qty": 9.254,
     "notionalUsd": 549881.0086,
     "distPct": -0.09474210727630908
+  },
+  {
+    "timestamp": "2026-11-29T07:03:29.137Z",
+    "midPrice": 59435.95,
+    "side": "BID",
+    "price": 59435.9,
+    "qty": 8.438,
+    "notionalUsd": 501520.1242,
+    "distPct": -0.00008412417063348768
+  },
+  {
+    "timestamp": "2026-11-29T07:03:29.137Z",
+    "midPrice": 59435.95,
+    "side": "BID",
+    "price": 59383.3,
+    "qty": 9.264,
+    "notionalUsd": 550126.8912,
+    "distPct": -0.08858275168478705
+  },
+  {
+    "timestamp": "2026-11-29T07:03:29.137Z",
+    "midPrice": 59435.95,
+    "side": "ASK",
+    "price": 59470.3,
+    "qty": 15.611,
+    "notionalUsd": 928390.8533000001,
+    "distPct": 0.05779330523026186
   }
 ]

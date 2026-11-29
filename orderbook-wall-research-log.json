@@ -3,42 +3,6 @@
     "timestamp": "2026-10-03T04:46:35.820Z",
     "midPrice": 84533.35,
     "side": "ASK",
-    "price": 84550,
-    "qty": 6.764,
-    "notionalUsd": 571896.2000000001,
-    "distPct": 0.019696368356387363
-  },
-  {
-    "timestamp": "2026-10-03T04:46:35.820Z",
-    "midPrice": 84533.35,
-    "side": "ASK",
-    "price": 84550.2,
-    "qty": 7.64,
-    "notionalUsd": 645963.5279999999,
-    "distPct": 0.019932961369673943
-  },
-  {
-    "timestamp": "2026-10-03T04:46:35.820Z",
-    "midPrice": 84533.35,
-    "side": "ASK",
-    "price": 84554.3,
-    "qty": 9.479,
-    "notionalUsd": 801490.2097,
-    "distPct": 0.024783118142126255
-  },
-  {
-    "timestamp": "2026-10-03T04:46:35.820Z",
-    "midPrice": 84533.35,
-    "side": "ASK",
-    "price": 84572.4,
-    "qty": 8.844,
-    "notionalUsd": 747958.3055999998,
-    "distPct": 0.046194785844862835
-  },
-  {
-    "timestamp": "2026-10-03T04:46:35.820Z",
-    "midPrice": 84533.35,
-    "side": "ASK",
     "price": 84572.5,
     "qty": 8.678,
     "notionalUsd": 733920.155,
@@ -179998,5 +179962,41 @@
     "qty": 15.654,
     "notionalUsd": 929210.4822000001,
     "distPct": 0.08523194301010038
+  },
+  {
+    "timestamp": "2026-11-29T00:18:28.065Z",
+    "midPrice": 59220.05,
+    "side": "BID",
+    "price": 59200,
+    "qty": 11.754,
+    "notionalUsd": 695836.7999999999,
+    "distPct": -0.03385677654781262
+  },
+  {
+    "timestamp": "2026-11-29T00:18:28.065Z",
+    "midPrice": 59220.05,
+    "side": "BID",
+    "price": 59195.6,
+    "qty": 13.81,
+    "notionalUsd": 817491.236,
+    "distPct": -0.041286692598206796
+  },
+  {
+    "timestamp": "2026-11-29T00:18:28.065Z",
+    "midPrice": 59220.05,
+    "side": "ASK",
+    "price": 59224,
+    "qty": 10.221,
+    "notionalUsd": 605328.504,
+    "distPct": 0.006670038272505831
+  },
+  {
+    "timestamp": "2026-11-29T00:18:28.065Z",
+    "midPrice": 59220.05,
+    "side": "ASK",
+    "price": 59271.3,
+    "qty": 9.291,
+    "notionalUsd": 550689.6483,
+    "distPct": 0.0865416358142217
   }
 ]

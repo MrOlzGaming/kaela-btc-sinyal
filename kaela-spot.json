@@ -168,10 +168,5 @@
       "btcBought": 0.00008488885078322698
     }
   ],
-  "lastBuyDateKey": "2026-12-01",
-  "pendingLiveBuy": {
-    "dateKey": "2026-12-01",
-    "usdAmount": 5,
-    "createdAt": "2026-11-30T16:01:16.842Z"
-  }
+  "lastBuyDateKey": "2026-12-01"
 }

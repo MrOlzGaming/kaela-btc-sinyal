@@ -75,6 +75,42 @@
         "lastTry": 1793837766282
       },
       "shadowClosed": true
+    },
+    "mx2iot539knf": {
+      "signalId": "2026113001",
+      "direction": "buy",
+      "sl": 54854.35,
+      "tp": 75703.11000000002,
+      "patternType": "wedge_falling",
+      "mode": "sniper",
+      "wibowoRoute": "demo",
+      "demo": {
+        "trailR": 3,
+        "currentSl": 54854.35,
+        "peak": 60093.2,
+        "slNativeOk": true,
+        "entryPrice": 60093.2,
+        "qty": 0.1056,
+        "leverage": 10,
+        "marginUsd": 634.3300697745001,
+        "nilaiPosisi": 6343.300697745,
+        "openedAt": "2026-11-30T00:15:55.214Z",
+        "partialDone": false,
+        "partialPnlUsd": 0,
+        "leg2": null,
+        "closedAt": null,
+        "exitPrice": null,
+        "pnlUsd": null
+      },
+      "real": null,
+      "realRetry": {
+        "since": 1795997755423,
+        "alerted": [
+          1
+        ],
+        "tries": 1,
+        "lastTry": 1795997755423
+      }
     }
   },
   "stats": {

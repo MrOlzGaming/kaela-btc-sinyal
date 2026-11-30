@@ -1,6 +1,6 @@
 {
   "balance": 0,
-  "balanceUpdatedAt": "2026-11-30T00:00:08.051Z",
+  "balanceUpdatedAt": "2026-11-30T00:15:07.410Z",
   "orders": [
     {
       "id": "mvrd5tiixovm",
@@ -95,6 +95,51 @@
       },
       "exitPrice": 75934.8,
       "liveClosedFrom": "sniperBtcDualExec"
+    },
+    {
+      "id": "mx2iot539knf",
+      "signalId": "2026113001",
+      "status": "floating",
+      "asset": "btc",
+      "mode": "sniper",
+      "gapCreatedTime": null,
+      "direction": "buy",
+      "strategyType": "breakout",
+      "triggerPrice": 60066.54,
+      "testLevel": null,
+      "confirmationNote": "Breakout pola Falling Wedge -- candle harian BTCUSDT CLOSE di atas batas pola ($60,013.02). SL nempel lebar pola itu sendiri (nyawa 8.7%), bukan zona jauh. Deteksi otomatis chartPatterns.js.",
+      "tpReasoning": "Exit: SL TRAILING 3x jarak invalidasi awal -- ngikut harga terbaik, cuma bisa naik, TANPA TP tetap (profit gak dibatesin).",
+      "entryPrice": 60066.54,
+      "tp": 75703.11000000002,
+      "sl": 54854.35,
+      "originalSl": 54854.35,
+      "exposure": 1.5,
+      "leverage": 10,
+      "marginUsd": 150,
+      "notes": "Analisa otomatis Kaela (BTCUSDT, mode pola chart): eksekusi LIVE otomatis ke Binance Demo di siklus lokal berikutnya (~15 menit).",
+      "patternType": "wedge_falling",
+      "partialTp": 75703.11000000002,
+      "partialDone": false,
+      "remainingFraction": 1,
+      "trailSmaLen": 10,
+      "realizedPnlUsd": 0,
+      "smartMoneyGapAtEntry": -8.85,
+      "silentTest": false,
+      "createdAt": "2026-11-30T00:15:50.151Z",
+      "triggeredAt": "2026-11-30T00:15:50.151Z",
+      "closedAt": null,
+      "closeReason": null,
+      "pnlUsd": null,
+      "pnlPct": null,
+      "liveExecutedAt": "2026-11-30T00:16:01.291Z",
+      "liveExecution": {
+        "demo": {
+          "ok": true,
+          "filledQty": 0.1056
+        },
+        "real": null,
+        "wibowoRoute": "demo"
+      }
     }
   ]
 }

@@ -87,7 +87,7 @@
       "demo": {
         "trailR": 3,
         "currentSl": 54854.35,
-        "peak": 60454.7,
+        "peak": 60497.8,
         "slNativeOk": true,
         "entryPrice": 60093.2,
         "qty": 0.1056,
@@ -109,8 +109,8 @@
           1,
           2
         ],
-        "tries": 109,
-        "lastTry": 1796095811547
+        "tries": 110,
+        "lastTry": 1796096712867
       }
     }
   },

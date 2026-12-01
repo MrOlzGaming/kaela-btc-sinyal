@@ -682,5 +682,46 @@
     },
     "eurMaxMovePct": 0,
     "reportSentAt": 1795615203502
+  },
+  {
+    "key": "2026-12-01T10:00",
+    "label": "ISM Manufacturing PMI (Nov)",
+    "timeMs": 1796137200000,
+    "eur": {
+      "base": 1.0896,
+      "s5": 1.0894,
+      "s10": 1.0892,
+      "m1": 1.0891,
+      "m2": 1.089,
+      "m5": 1.0876,
+      "m10": 1.0869,
+      "m15": 1.0872,
+      "m30": 1.0874
+    },
+    "btc": {
+      "base": 61087.3,
+      "s5": 61017.2,
+      "s10": 61017.8,
+      "m1": 60833.67,
+      "m2": 60790.45,
+      "m5": 60913.65,
+      "m10": 60731.22,
+      "m15": 60592.52,
+      "m30": 60933.88
+    },
+    "signal": {
+      "none": true
+    },
+    "trade": null,
+    "realReady": {
+      "ok": false,
+      "balance": 0,
+      "minBalance": 7,
+      "notional": 0,
+      "leverage": 50,
+      "note": "saldo real $0.00 -> posisi $0.00 (lev 50x), di bawah minimum $15 -- perlu setoran dulu (saldo minimal ~$7)"
+    },
+    "eurMaxMovePct": -0.03671071953009875,
+    "reportSentAt": 1796139003651
   }
 ]

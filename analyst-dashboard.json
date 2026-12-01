@@ -1,8 +1,8 @@
 {
   "btc": {
-    "price": 59689.58,
+    "price": 59760.48,
     "conviction": {
-      "score": 0,
+      "score": 1,
       "verdict": "⚪ NETRAL / Campuran",
       "factors": [
         {
@@ -13,22 +13,22 @@
         {
           "label": "MVRV (on-chain)",
           "v": 0,
-          "reason": "1.15 -- Fair value / akumulasi"
+          "reason": "1.13 -- Fair value / akumulasi"
         },
         {
           "label": "NUPL (on-chain)",
           "v": 0,
-          "reason": "0.13 -- Hope / Fear"
+          "reason": "0.11 -- Hope / Fear"
         },
         {
           "label": "Fear & Greed",
           "v": 1,
-          "reason": "19/100 -- Extreme Fear (kontrarian)"
+          "reason": "12/100 -- Extreme Fear (kontrarian)"
         },
         {
           "label": "Stablecoin Supply",
           "v": 0,
-          "reason": "-0.31% (7 hari) -- stabil"
+          "reason": "-0.87% (7 hari) -- stabil"
         },
         {
           "label": "M2 Money Supply (YoY)",
@@ -42,35 +42,35 @@
         },
         {
           "label": "Credit Spread (High-Yield)",
-          "v": -1,
-          "reason": "MELEBAR -- pasar kredit mulai waspada/risk-off -- historis headwind buat BTC (aset risiko)"
+          "v": 0,
+          "reason": "STABIL -- netral"
         },
         {
           "label": "ETF Flow (institusi)",
           "v": -1,
-          "reason": "0/7 hari inflow, net 7hari $-3201jt -- distribusi institusi konsisten"
+          "reason": "0/7 hari inflow, net 7hari $-3318jt -- distribusi institusi konsisten"
         }
       ],
       "totalFactors": 9
     },
     "trackRecord": null,
     "regime": {
-      "corr30": 0.7293484435693923,
-      "corr90": 0.5411842446352025,
+      "corr30": 0.7385577621239471,
+      "corr90": 0.5377569682944316,
       "label30": "KUAT POSITIF",
       "label90": "moderat positif",
       "sampleDays": 82,
-      "latestDate": "2026-11-27"
+      "latestDate": "2026-11-30"
     },
     "advancedMacro": {
       "dvol": {
-        "value": 52.38,
-        "changePct": 0.11467889908257314
+        "value": 48.21,
+        "changePct": -9.174830444611901
       },
       "stablecoin": {
-        "current": 242519017460.30096,
-        "weekAgo": 243272084355.8409,
-        "changePct": -0.30955746424173164
+        "current": 241924577545.82214,
+        "weekAgo": 244038684561.27362,
+        "changePct": -0.8662999553747651
       },
       "yieldCurve": {
         "value": 0.19,
@@ -83,19 +83,19 @@
         "changePctYoY": 6.467623355784998
       },
       "fedRate": {
-        "value": 3.88,
-        "date": "2026-11-27",
-        "changeBps": 25
+        "value": 3.89,
+        "date": "2026-11-30",
+        "changeBps": 26.00000000000002
       },
       "creditSpread": {
-        "value": 3.68,
-        "date": "2026-11-27",
-        "changeBps": 54
+        "value": 3.6,
+        "date": "2026-11-30",
+        "changeBps": 16.000000000000014
       },
       "etfFlow": {
-        "date": "2026-11-27",
-        "latestNetFlowUsd": -389031583.7700002,
-        "sum7dUsd": -3201224345.26,
+        "date": "2026-11-30",
+        "latestNetFlowUsd": -423452006.6,
+        "sum7dUsd": -3318255057.525,
         "positiveDays7d": 0,
         "totalDays7d": 7
       },
@@ -111,15 +111,15 @@
     }
   },
   "xau": {
-    "price": 3625.92,
+    "price": 3602.98,
     "conviction": {
-      "score": -3,
-      "verdict": "🔴 BEARISH KUAT",
+      "score": -2,
+      "verdict": "🔴 Condong Bearish",
       "factors": [
         {
           "label": "RSI Teknikal",
           "v": 0,
-          "reason": "RSI 35 netral"
+          "reason": "RSI 34 netral"
         },
         {
           "label": "DXY (Dolar)",
@@ -128,8 +128,8 @@
         },
         {
           "label": "Real Yield 10Y",
-          "v": -1,
-          "reason": "NAIK -- Emas cenderung TERTEKAN (biaya peluang pegang Emas naik)"
+          "v": 0,
+          "reason": "STABIL -- Emas netral"
         },
         {
           "label": "Fed Funds Rate",
@@ -145,24 +145,24 @@
       "winRatePct": 60.71428571428571
     },
     "regime": {
-      "corr30": -0.09451042375526109,
-      "corr90": -0.3491489936767832,
+      "corr30": -0.09598415675257578,
+      "corr90": -0.34965981766792553,
       "label30": "lemah/gak konsisten",
       "label90": "moderat negatif",
       "sampleDays": 83,
-      "latestDate": "2026-11-30"
+      "latestDate": "2026-12-01"
     },
     "macro": {
       "dxy": {
         "latest": {
-          "date": "2026-11-30",
-          "value": 104.423
+          "date": "2026-12-01",
+          "value": 104.729
         },
         "prev": {
           "date": null,
-          "value": 103.81
+          "value": 103.67
         },
-        "changePct": 0.5905018784317498,
+        "changePct": 1.0215105623613365,
         "trend": {
           "arah": "MENGUAT",
           "efekEmas": "cenderung TERTEKAN (dolar kuat = Emas lebih mahal buat pembeli non-dolar)"
@@ -170,17 +170,17 @@
       },
       "realYield": {
         "latest": {
+          "date": "2026-11-30",
+          "value": 2.78
+        },
+        "prev": {
           "date": "2026-11-27",
           "value": 2.79
         },
-        "prev": {
-          "date": "2026-11-25",
-          "value": 2.73
-        },
-        "changePct": 2.1978021978021998,
+        "changePct": -0.3584229390681086,
         "trend": {
-          "arah": "NAIK",
-          "efekEmas": "cenderung TERTEKAN (biaya peluang pegang Emas naik)"
+          "arah": "STABIL",
+          "efekEmas": "netral"
         }
       }
     },
@@ -191,5 +191,5 @@
       "inverted": false
     }
   },
-  "updatedAt": "2026-11-30T23:16:01.423Z"
+  "updatedAt": "2026-12-01T23:16:00.337Z"
 }

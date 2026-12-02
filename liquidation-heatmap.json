@@ -162,19 +162,19 @@
     },
     "60000": {
       "longLiquidatedUsd": 8955482.303200005,
-      "shortLiquidatedUsd": 8027083.884999999,
+      "shortLiquidatedUsd": 8044805.853699998,
       "longCount": 1137,
-      "shortCount": 718,
+      "shortCount": 723,
       "firstSeen": 1795187951973,
-      "lastSeen": 1796173096564
+      "lastSeen": 1796179251485
     },
     "60250": {
       "longLiquidatedUsd": 9056160.622500002,
-      "shortLiquidatedUsd": 5633101.833100001,
+      "shortLiquidatedUsd": 5677339.925100001,
       "longCount": 1072,
-      "shortCount": 747,
+      "shortCount": 767,
       "firstSeen": 1795187795842,
-      "lastSeen": 1796159161730
+      "lastSeen": 1796179417903
     },
     "60500": {
       "longLiquidatedUsd": 8045010.235600007,

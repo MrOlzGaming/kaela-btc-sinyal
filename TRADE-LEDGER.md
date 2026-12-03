@@ -1,6 +1,6 @@
 # 📒 Buku Besar Trading Kaela (otomatis)
 
-Diperbarui otomatis: 2026-12-03 17:48 WITA -- dari jurnal SEMUA sistem (Sniper/Ranger/Ninja, demo & real, semua exchange). JANGAN diedit manual (ketimpa tiap 15 menit). Data mesin: `trade-ledger.json`.
+Diperbarui otomatis: 2026-12-03 18:03 WITA -- dari jurnal SEMUA sistem (Sniper/Ranger/Ninja, demo & real, semua exchange). JANGAN diedit manual (ketimpa tiap 15 menit). Data mesin: `trade-ledger.json`.
 
 ## Ringkasan per metode (trade yang udah tutup)
 
@@ -32,7 +32,7 @@ Diperbarui otomatis: 2026-12-03 17:48 WITA -- dari jurnal SEMUA sistem (Sniper/R
 ### #2026113001 — 🎯 Sniper · Pola Chart (wedge falling) · Kaela Demo · Binance
 - Buka: 2026-11-30 08:15 WITA — BTC LONG @ 60,093.2 (SL 54,854.4), 10x
 - Alasan buka: Chart Pattern (Falling Wedge) -- breakout wedge turun terkonfirmasi
-- Konteks entry: wibowoRoute=demo
+- Konteks entry: wibowoRoute=demo, shadowClosed=true
 - Tutup: 2026-12-03 17:38 WITA @ 54,800 — Alasan tutup: Stop Loss kena
 - Hasil: bersih -$558.96
 

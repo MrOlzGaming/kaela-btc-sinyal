@@ -1,6 +1,6 @@
 {
   "balance": 0,
-  "balanceUpdatedAt": "2026-12-03T09:45:07.437Z",
+  "balanceUpdatedAt": "2026-12-03T10:00:07.566Z",
   "orders": [
     {
       "id": "mvrd5tiixovm",
@@ -99,7 +99,7 @@
     {
       "id": "mx2iot539knf",
       "signalId": "2026113001",
-      "status": "floating",
+      "status": "closed_live",
       "asset": "btc",
       "mode": "sniper",
       "gapCreatedTime": null,
@@ -127,10 +127,10 @@
       "silentTest": false,
       "createdAt": "2026-11-30T00:15:50.151Z",
       "triggeredAt": "2026-11-30T00:15:50.151Z",
-      "closedAt": null,
-      "closeReason": null,
-      "pnlUsd": null,
-      "pnlPct": null,
+      "closedAt": "2026-12-03T09:38:43.882Z",
+      "closeReason": "SL",
+      "pnlUsd": -558.9619199999997,
+      "pnlPct": -88.11846491822575,
       "liveExecutedAt": "2026-11-30T00:16:01.291Z",
       "liveExecution": {
         "demo": {
@@ -139,7 +139,9 @@
         },
         "real": null,
         "wibowoRoute": "demo"
-      }
+      },
+      "exitPrice": 54800,
+      "liveClosedFrom": "sniperBtcDualExec"
     }
   ]
 }

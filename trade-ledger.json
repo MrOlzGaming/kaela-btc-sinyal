@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T09:48:37.984Z",
+ "updatedAt": "2026-12-03T10:03:27.200Z",
  "count": 71,
  "trades": [
   {
@@ -36,7 +36,8 @@
     "tp": 75703.11000000002,
     "patternType": "wedge_falling",
     "mode": "sniper",
-    "wibowoRoute": "demo"
+    "wibowoRoute": "demo",
+    "shadowClosed": true
    }
   },
   {
@@ -493,9 +494,9 @@
    "entry": 82919.3,
    "sl": null,
    "exit": null,
-   "qty": 1.7679,
+   "qty": 2.3984,
    "leverage": null,
-   "marginUsd": 46248.8973283602,
+   "marginUsd": 68478.40613672041,
    "openedAt": "2026-10-11T01:01:08.438Z",
    "closedAt": null,
    "status": "terbuka",
@@ -506,8 +507,8 @@
    "reasonCloseCode": null,
    "reasonClose": null,
    "context": {
-    "layers": 2,
-    "ditanam": 46248.8973283602,
+    "layers": 3,
+    "ditanam": 68478.40613672041,
     "modalGrid": 370491.81347267004,
     "athAwal": 126199.63,
     "returnModalDitanamPct": null

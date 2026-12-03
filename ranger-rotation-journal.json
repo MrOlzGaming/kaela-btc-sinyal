@@ -1,6 +1,44 @@
 {
-  "floating": null,
-  "lastScanCloseTime": 1796299199999,
+  "floating": {
+    "id": "ranger-rotasi-1796313619093",
+    "signalId": "2026120401",
+    "coin": "INJ",
+    "direction": "buy",
+    "patternType": "wedge_falling",
+    "sl": 5.527225,
+    "partialTp": 8.040550000000001,
+    "openedAt": "2026-12-03T16:00:19.093Z",
+    "wibowoRoute": "demo",
+    "exchange": "bybit",
+    "legs": {
+      "demo": {
+        "entryPrice": 6.365,
+        "qty": 1135.3,
+        "remainingQty": 1135.3,
+        "sl": 5.527225,
+        "risk": 0.8377750000000006,
+        "peak": 6.365,
+        "leverage": 7,
+        "margin": 1032.3626097568929,
+        "nilaiPosisi": 7226.538268298251,
+        "partialDone": false,
+        "realizedPnlUsd": 0,
+        "nativeSl": true,
+        "liquidationPrice": null,
+        "crossMargin": true
+      },
+      "real": null
+    },
+    "realRetry": {
+      "since": 1796313616151,
+      "alerted": [
+        1
+      ],
+      "tries": 1,
+      "lastTry": 1796313616151
+    }
+  },
+  "lastScanCloseTime": 1796313599999,
   "closedCount": 8,
   "stats": {
     "demo": {
@@ -15,7 +53,7 @@
     }
   },
   "dailySignalSeq": {
-    "dayKey": "20261126",
+    "dayKey": "20261204",
     "count": 1
   },
   "history": [

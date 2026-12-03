@@ -762,5 +762,44 @@
     },
     "eurMaxMovePct": -0.018453589223122346,
     "reportSentAt": 1796306403491
+  },
+  {
+    "key": "2026-12-03T10:00",
+    "label": "ISM Services PMI (Nov)",
+    "timeMs": 1796310000000,
+    "eur": {
+      "base": 1.0826,
+      "s5": 1.0824,
+      "m1": 1.0826,
+      "m2": 1.083,
+      "m5": 1.0829,
+      "m10": 1.0828,
+      "m15": 1.083,
+      "m30": 1.0828
+    },
+    "btc": {
+      "base": 52807.91,
+      "s5": 52804.07,
+      "m1": 52797.43,
+      "m2": 52762.93,
+      "m5": 52904.19,
+      "m10": 52832.03,
+      "m15": 52985.42,
+      "m30": 53826.16
+    },
+    "signal": {
+      "none": true
+    },
+    "trade": null,
+    "realReady": {
+      "ok": false,
+      "balance": 0,
+      "minBalance": 7,
+      "notional": 0,
+      "leverage": 50,
+      "note": "saldo real $0.00 -> posisi $0.00 (lev 50x), di bawah minimum $15 -- perlu setoran dulu (saldo minimal ~$7)"
+    },
+    "eurMaxMovePct": -0.027711065952333917,
+    "reportSentAt": 1796311805547
   }
 ]

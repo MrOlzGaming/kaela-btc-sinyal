@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T12:04:01.053Z",
+ "updatedAt": "2026-12-03T12:18:38.157Z",
  "count": 71,
  "trades": [
   {
@@ -54,19 +54,19 @@
    "direction": "LONG",
    "entry": 552.39,
    "sl": 501.23125,
-   "exit": null,
+   "exit": 501.23125,
    "qty": 13.17,
    "leverage": 10,
    "marginUsd": 727.8689285242501,
    "openedAt": "2026-11-25T20:00:21.070Z",
-   "closedAt": null,
-   "status": "terbuka",
+   "closedAt": "2026-12-03T12:15:13.637Z",
+   "status": "tutup",
    "grossUsd": null,
    "feeUsd": null,
-   "netUsd": null,
+   "netUsd": -673.7607375,
    "reasonOpen": "Chart Pattern (Falling Wedge) -- breakout wedge turun terkonfirmasi",
-   "reasonCloseCode": null,
-   "reasonClose": null,
+   "reasonCloseCode": "SL",
+   "reasonClose": "Stop Loss kena",
    "slot": "rotasi",
    "context": {
     "id": "ranger-rotasi-1795636821071",
@@ -74,11 +74,8 @@
     "coin": "BNB",
     "direction": "buy",
     "patternType": "wedge_falling",
-    "sl": 501.23125,
-    "partialTp": 654.7075,
     "openedAt": "2026-11-25T20:00:21.070Z",
-    "wibowoRoute": "demo",
-    "exchange": "bybit"
+    "wibowoRoute": "demo"
    }
   },
   {

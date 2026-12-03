@@ -723,5 +723,44 @@
     },
     "eurMaxMovePct": -0.03671071953009875,
     "reportSentAt": 1796139003651
+  },
+  {
+    "key": "2026-12-03T08:30",
+    "label": "Jobless Claims (mingguan)",
+    "timeMs": 1796304600000,
+    "eur": {
+      "base": 1.0838,
+      "s5": 1.0836,
+      "m1": 1.0834,
+      "m2": 1.0834,
+      "m5": 1.0836,
+      "m10": 1.0833,
+      "m15": 1.0833,
+      "m30": 1.0826
+    },
+    "btc": {
+      "base": 51891.21,
+      "s5": 51871.27,
+      "m1": 52003.14,
+      "m2": 52033.47,
+      "m5": 51944.45,
+      "m10": 51761.86,
+      "m15": 52206.02,
+      "m30": 52483.1
+    },
+    "signal": {
+      "none": true
+    },
+    "trade": null,
+    "realReady": {
+      "ok": false,
+      "balance": 0,
+      "minBalance": 7,
+      "notional": 0,
+      "leverage": 50,
+      "note": "saldo real $0.00 -> posisi $0.00 (lev 50x), di bawah minimum $15 -- perlu setoran dulu (saldo minimal ~$7)"
+    },
+    "eurMaxMovePct": -0.018453589223122346,
+    "reportSentAt": 1796306403491
   }
 ]

@@ -5108,5 +5108,15 @@
     "type": "price-alert",
     "date": "2026-12-03T11:16:03.445Z",
     "content": "🟫 🚀 PERGERAKAN HARGA MENDADAK -- 🟡 XAUUSDT NAIK 3.00% dalam 24 jam terakhir\n\nDari $3,625 ke $3,734.\n\n⚠️ Fakta pergerakan harga murni (ambang Emas estimasi wajar, histori data masih pendek buat statistik penuh) -- Kaela TIDAK menebak penyebab atau arah selanjutnya. Murni informasi, bukan ajakan aksi apapun.\n\n🔗 https://kaela-btc-sinyal.netlify.app"
+  },
+  {
+    "type": "daily-checklist-report",
+    "date": "2026-12-03T12:01:14.423Z",
+    "content": "🧪 *Vector [QA Tester]* lapor ke Kaela, checklist otomatisasi harian 2026-12-03 udah dicek:\n\n✅ Berita Pagi\n✅ Berita Siang\n✅ Berita Sore\n✅ Anomaly Scanner\n✅ Bloomberg Mini (laporan pribadi Olan)\n✅ Bloomberg Mini (laporan grup WA)\n✅ Sniper Analisa Harian\n✅ Ucapan Ulang Tahun\n❌ BELUM Whale Daily Digest\n\n⚠️ Ada yang belum kekirim walau udah dipaksa jalan -- cek log Vultr, kemungkinan datanya emang kosong/skip wajar hari ini (bukan otomatis berarti bug).\n\n🔍 Kesehatan Mandor (jalan beneran + gak spam):\n⚠️ Whale scan KETINGGALAN 7353 blok (~1225.5 jam) -- cek run-vultr-executor.sh/log, kemungkinan kegate/macet lagi.\n✅ Econ-calendar-live jalan (state terakhir 1 menit lalu).\n⏸️ Ninja MR paper 5M: dimatikan lewat config (sengaja).\n✅ Ninja MR eksekutor BingX 15M jalan (candle terakhir 1 menit lalu).\n✅ Regression test hari ini: 109 lolos, 0 gagal (7s, salinan bersih repo).\n⏳ Verifikasi endpoint BingX belum jalan (nunggu akun demo kosong / Ninja MR gak pegang posisi).\n✅ Gak ada dobel-kirim ke 7 tipe harian + 1 prefix dinamis (cek 7 hari terakhir).\n\n— Kaela"
+  },
+  {
+    "type": "price-alert",
+    "date": "2026-12-03T12:01:19.059Z",
+    "content": "🟫 📉 PERGERAKAN HARGA MENDADAK -- 🟧 BTCUSDT TURUN 12.51% dalam 24 jam terakhir\n\nDari $60,033 ke $52,520.\n\n⚠️ Fakta pergerakan harga murni -- Kaela TIDAK menebak penyebab atau arah selanjutnya. Murni informasi, bukan ajakan aksi apapun.\n\n🔗 https://kaela-btc-sinyal.netlify.app"
   }
 ]

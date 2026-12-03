@@ -98,9 +98,10 @@
         "partialDone": false,
         "partialPnlUsd": 0,
         "leg2": null,
-        "closedAt": null,
-        "exitPrice": null,
-        "pnlUsd": null
+        "closedAt": "2026-12-03T09:38:43.882Z",
+        "exitPrice": 54800,
+        "pnlUsd": -558.9619199999997,
+        "closeReason": "SL"
       },
       "real": null,
       "realRetry": {
@@ -118,8 +119,8 @@
   "stats": {
     "demo": {
       "wins": 0,
-      "losses": 2,
-      "totalPnlUsd": -744.5860199774991
+      "losses": 3,
+      "totalPnlUsd": -1303.5479399774988
     },
     "real": {
       "wins": 0,

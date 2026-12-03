@@ -1,43 +1,7 @@
 {
   "pattern": {
-    "floating": {
-      "id": "ranger-btc-dual-1795694416250",
-      "signalId": "2026112601",
-      "direction": "buy",
-      "patternType": "wedge_falling",
-      "sl": 54854.35,
-      "partialTp": 72433.33000000002,
-      "wibowoRoute": "demo",
-      "trailR": 3,
-      "manualReason": null,
-      "triggeredAt": "2026-11-26T12:00:16.250Z",
-      "demo": {
-        "entryPrice": 60613.6,
-        "qty": 0.046,
-        "leverage": 9,
-        "margin": 310.63998051066665,
-        "nilaiPosisi": 2795.759824596,
-        "currentSl": 54854.35,
-        "partialDone": false,
-        "remainingFraction": 1,
-        "realizedPnlUsd": 0,
-        "refEntryPrice": 60714.01,
-        "venueGapPct": -0.1653819274991118,
-        "peak": 61808.6
-      },
-      "real": null,
-      "realRetry": {
-        "since": 1795694412091,
-        "alerted": [
-          1,
-          2
-        ],
-        "tries": 192,
-        "lastTry": 1795867211420,
-        "expired": true
-      }
-    },
-    "closedCount": 1,
+    "floating": null,
+    "closedCount": 2,
     "stats": {
       "demo": {
         "wins": 1,
@@ -55,6 +19,49 @@
       "count": 1
     },
     "history": [
+      {
+        "id": "ranger-btc-dual-1795694416250",
+        "signalId": "2026112601",
+        "direction": "buy",
+        "patternType": "wedge_falling",
+        "sl": 54854.35,
+        "partialTp": 72433.33000000002,
+        "wibowoRoute": "demo",
+        "trailR": 3,
+        "manualReason": null,
+        "triggeredAt": "2026-11-26T12:00:16.250Z",
+        "demo": {
+          "entryPrice": 60613.6,
+          "qty": 0.046,
+          "leverage": 9,
+          "margin": 310.63998051066665,
+          "nilaiPosisi": 2795.759824596,
+          "currentSl": 54854.35,
+          "partialDone": false,
+          "remainingFraction": 1,
+          "realizedPnlUsd": 0,
+          "refEntryPrice": 60714.01,
+          "venueGapPct": -0.1653819274991118,
+          "peak": 61808.6,
+          "closedAt": "2026-12-03T09:45:17.444Z",
+          "exitPrice": null,
+          "legPnlUsd": null,
+          "untracked": true,
+          "closeReason": "OFFLINE_UNTRACKED"
+        },
+        "real": null,
+        "realRetry": {
+          "since": 1795694412091,
+          "alerted": [
+            1,
+            2
+          ],
+          "tries": 192,
+          "lastTry": 1795867211420,
+          "expired": true
+        },
+        "archivedAt": "2026-12-03T09:45:22.196Z"
+      },
       {
         "id": "ranger-btc-dual-1791259210044",
         "signalId": "2026100601",

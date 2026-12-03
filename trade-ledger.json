@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T09:33:26.152Z",
+ "updatedAt": "2026-12-03T09:48:37.984Z",
  "count": 71,
  "trades": [
   {
@@ -16,19 +16,19 @@
    "direction": "LONG",
    "entry": 60093.2,
    "sl": 54854.35,
-   "exit": null,
+   "exit": 54800,
    "qty": 0.1056,
    "leverage": 10,
    "marginUsd": 634.3300697745001,
    "openedAt": "2026-11-30T00:15:55.214Z",
-   "closedAt": null,
-   "status": "terbuka",
+   "closedAt": "2026-12-03T09:38:43.882Z",
+   "status": "tutup",
    "grossUsd": null,
    "feeUsd": null,
-   "netUsd": null,
+   "netUsd": -558.9619199999997,
    "reasonOpen": "Chart Pattern (Falling Wedge) -- breakout wedge turun terkonfirmasi",
-   "reasonCloseCode": null,
-   "reasonClose": null,
+   "reasonCloseCode": "SL",
+   "reasonClose": "Stop Loss kena",
    "context": {
     "signalId": "2026113001",
     "direction": "buy",
@@ -2315,14 +2315,14 @@
    "leverage": 9,
    "marginUsd": 310.63998051066665,
    "openedAt": null,
-   "closedAt": null,
-   "status": "terbuka",
+   "closedAt": "2026-12-03T09:45:17.444Z",
+   "status": "tutup",
    "grossUsd": null,
    "feeUsd": null,
    "netUsd": null,
    "reasonOpen": "Chart Pattern (Falling Wedge) -- breakout wedge turun terkonfirmasi",
-   "reasonCloseCode": null,
-   "reasonClose": null,
+   "reasonCloseCode": "OFFLINE_UNTRACKED",
+   "reasonClose": "OFFLINE_UNTRACKED",
    "slot": "pattern",
    "context": {
     "id": "ranger-btc-dual-1795694416250",
@@ -2333,7 +2333,8 @@
     "partialTp": 72433.33000000002,
     "wibowoRoute": "demo",
     "trailR": 3,
-    "triggeredAt": "2026-11-26T12:00:16.250Z"
+    "triggeredAt": "2026-11-26T12:00:16.250Z",
+    "archivedAt": "2026-12-03T09:45:22.196Z"
    }
   },
   {

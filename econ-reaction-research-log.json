@@ -1766,5 +1766,31 @@
       "binanceGlobalLongPct": 70.89,
       "topVsGlobalGap": -2.66
     }
+  },
+  {
+    "recordedAt": "2026-12-03T15:05:03.245Z",
+    "key": "2026-12-03T10:00:00-05:00__ISM Services PMI",
+    "title": "ISM Services PMI",
+    "timeMs": 1796310000000,
+    "actual": "61.9",
+    "forecast": "54.6",
+    "previous": "54.5",
+    "conclusionLabel": "HAWKISH 📉",
+    "expectedDirection": "tertekan",
+    "dxyChangePct": -0.0286,
+    "btcBefore": 52575.5,
+    "btcAfter": 52803.9,
+    "btcReactionPct": 0.4344,
+    "divergence": true,
+    "positioningBefore": {
+      "fundingRate": 0.0000132698818108,
+      "openInterest": 38322.62760000022,
+      "longAccountPct": 80,
+      "shortAccountPct": 20,
+      "fearGreed": 13,
+      "binanceTopLongPct": 66.45,
+      "binanceGlobalLongPct": 81.69,
+      "topVsGlobalGap": -15.24
+    }
   }
 ]

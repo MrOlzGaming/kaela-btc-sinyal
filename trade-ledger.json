@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T22:48:35.194Z",
+ "updatedAt": "2026-12-04T23:03:35.153Z",
  "count": 72,
  "trades": [
   {
@@ -529,9 +529,9 @@
    "entry": 82919.3,
    "sl": null,
    "exit": null,
-   "qty": 2.3984,
+   "qty": 3.0889,
    "leverage": null,
-   "marginUsd": 68478.40613672041,
+   "marginUsd": 90707.91494508061,
    "openedAt": "2026-10-11T01:01:08.438Z",
    "closedAt": null,
    "status": "terbuka",
@@ -542,8 +542,8 @@
    "reasonCloseCode": null,
    "reasonClose": null,
    "context": {
-    "layers": 3,
-    "ditanam": 68478.40613672041,
+    "layers": 4,
+    "ditanam": 90707.91494508061,
     "modalGrid": 370491.81347267004,
     "athAwal": 126199.63,
     "returnModalDitanamPct": null

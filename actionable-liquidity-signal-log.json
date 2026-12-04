@@ -4062,5 +4062,13 @@
     "price": 52461.03,
     "burstUsd": 558178.4287,
     "burstCount": 58
+  },
+  {
+    "timestamp": "2026-12-04T07:01:20.811Z",
+    "type": "burst",
+    "side": "long",
+    "price": 51233.46,
+    "burstUsd": 1189179.2175,
+    "burstCount": 150
   }
 ]

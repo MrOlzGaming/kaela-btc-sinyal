@@ -1792,5 +1792,83 @@
       "binanceGlobalLongPct": 81.69,
       "topVsGlobalGap": -15.24
     }
+  },
+  {
+    "recordedAt": "2026-12-04T13:35:03.404Z",
+    "key": "2026-12-04T08:30:00-05:00__Average Hourly Earnings m/m",
+    "title": "Average Hourly Earnings m/m",
+    "timeMs": 1796391000000,
+    "actual": null,
+    "forecast": "0.3%",
+    "previous": "0.4%",
+    "conclusionLabel": "NETRAL ↔️",
+    "expectedDirection": null,
+    "dxyChangePct": -0.0152,
+    "btcBefore": 51832.5,
+    "btcAfter": 52407.7,
+    "btcReactionPct": 1.1097,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": 0.0000714153629367,
+      "openInterest": 36687.44590000022,
+      "longAccountPct": 77.68,
+      "shortAccountPct": 22.32,
+      "fearGreed": 6,
+      "binanceTopLongPct": 66.21,
+      "binanceGlobalLongPct": 80.16,
+      "topVsGlobalGap": -13.95
+    }
+  },
+  {
+    "recordedAt": "2026-12-04T13:35:03.488Z",
+    "key": "2026-12-04T08:30:00-05:00__Non-Farm Employment Change",
+    "title": "Non-Farm Employment Change",
+    "timeMs": 1796391000000,
+    "actual": "-12",
+    "forecast": "92K",
+    "previous": "165K",
+    "conclusionLabel": "DOVISH 📈",
+    "expectedDirection": "menguat",
+    "dxyChangePct": -0.0152,
+    "btcBefore": 51832.5,
+    "btcAfter": 52418.1,
+    "btcReactionPct": 1.1298,
+    "divergence": false,
+    "positioningBefore": {
+      "fundingRate": 0.0000714153629367,
+      "openInterest": 36687.44590000022,
+      "longAccountPct": 77.68,
+      "shortAccountPct": 22.32,
+      "fearGreed": 6,
+      "binanceTopLongPct": 66.21,
+      "binanceGlobalLongPct": 80.16,
+      "topVsGlobalGap": -13.95
+    }
+  },
+  {
+    "recordedAt": "2026-12-04T13:35:03.570Z",
+    "key": "2026-12-04T08:30:00-05:00__Unemployment Rate",
+    "title": "Unemployment Rate",
+    "timeMs": 1796391000000,
+    "actual": "7.5",
+    "forecast": "4.1%",
+    "previous": "4.1%",
+    "conclusionLabel": "DOVISH 📈",
+    "expectedDirection": "menguat",
+    "dxyChangePct": -0.0152,
+    "btcBefore": 51832.5,
+    "btcAfter": 52407.7,
+    "btcReactionPct": 1.1097,
+    "divergence": false,
+    "positioningBefore": {
+      "fundingRate": 0.0000714153629367,
+      "openInterest": 36687.44590000022,
+      "longAccountPct": 77.68,
+      "shortAccountPct": 22.32,
+      "fearGreed": 6,
+      "binanceTopLongPct": 66.21,
+      "binanceGlobalLongPct": 80.16,
+      "topVsGlobalGap": -13.95
+    }
   }
 ]

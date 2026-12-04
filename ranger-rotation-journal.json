@@ -32,10 +32,11 @@
     "realRetry": {
       "since": 1796313616151,
       "alerted": [
-        1
+        1,
+        2
       ],
-      "tries": 82,
-      "lastTry": 1796400013512
+      "tries": 83,
+      "lastTry": 1796400913613
     }
   },
   "lastScanCloseTime": 1796313599999,

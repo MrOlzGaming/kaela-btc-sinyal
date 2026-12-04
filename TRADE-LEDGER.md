@@ -1,6 +1,6 @@
 # 📒 Buku Besar Trading Kaela (otomatis)
 
-Diperbarui otomatis: 2026-12-05 06:33 WITA -- dari jurnal SEMUA sistem (Sniper/Ranger/Ninja, demo & real, semua exchange). JANGAN diedit manual (ketimpa tiap 15 menit). Data mesin: `trade-ledger.json`.
+Diperbarui otomatis: 2026-12-05 06:48 WITA -- dari jurnal SEMUA sistem (Sniper/Ranger/Ninja, demo & real, semua exchange). JANGAN diedit manual (ketimpa tiap 15 menit). Data mesin: `trade-ledger.json`.
 
 ## Ringkasan per metode (trade yang udah tutup)
 
@@ -12,7 +12,7 @@ Diperbarui otomatis: 2026-12-05 06:33 WITA -- dari jurnal SEMUA sistem (Sniper/R
 - **🏹 Ranger · Fair Value Gap · Kaela Demo (Bybit)**: 4 trade, menang 0/3 (0%), bersih -$949.09 (1 PnL gak kebaca)
 - **🏹 Ranger · Fair Value Gap · Olan Real (Binance)**: 2 trade, menang 2/2 (100%), bersih +$1.04
 - **🏹 Ranger · Pola Chart (wedge falling) · Kaela Demo (Binance)**: 1 trade, menang 0/0, bersih ? (1 PnL gak kebaca)
-- **🏹 Ranger · Pola Chart (wedge falling) · Kaela Demo (Bybit)**: 3 trade, menang 0/3 (0%), bersih -$2336.67
+- **🏹 Ranger · Pola Chart (wedge falling) · Kaela Demo (Bybit)**: 4 trade, menang 0/4 (0%), bersih -$3287.80
 - **🏹 Ranger · Pola Chart (wedge rising) · Kaela Demo (Binance)**: 1 trade, menang 1/1 (100%), bersih +$40.75
 - **🏹 Ranger · Pola Chart (wedge rising) · Kaela Demo (Bybit)**: 1 trade, menang 1/1 (100%), bersih +$397.65
 - **🏹 Ranger · Posisi manual/adopsi · Kaela Demo (Binance)**: 1 trade, menang 0/0, bersih ? (1 PnL gak kebaca)
@@ -22,12 +22,18 @@ Diperbarui otomatis: 2026-12-05 06:33 WITA -- dari jurnal SEMUA sistem (Sniper/R
 - **🥷 Ninja · Exhaustion · Kaela Demo (BingX)**: 9 trade, menang 3/9 (33%), bersih -$53.40
 - **🥷 Ninja · Mean Reversion · Kaela Demo (BingX)**: 2 trade, menang 1/2 (50%), bersih +$3.72
 
-## Posisi terbuka (2)
+## Posisi terbuka (1)
 
-- 🏹 Ranger · Pola Chart (wedge falling) · Kaela Demo · Bybit · INJ LONG @ 6.365 (SL 5.52722) sejak 2026-12-04 00:00 WITA
 - 🌾 Farmer · Pola Chart (grid tangga) · Olan Demo · BingX · BTCUSDT LONG @ 82,919.3 (SL ?) sejak 2026-10-11 09:01 WITA
 
 ## Trade terakhir (60 terbaru)
+
+### #2026120401 — 🏹 Ranger · Pola Chart (wedge falling) · Kaela Demo · Bybit · slot rotasi
+- Buka: 2026-12-04 00:00 WITA — INJ LONG @ 6.365 (SL 5.52722), 7x
+- Alasan buka: Chart Pattern (Falling Wedge) -- breakout wedge turun terkonfirmasi
+- Konteks entry: wibowoRoute=demo
+- Tutup: 2026-12-05 06:45 WITA @ 5.52722 — Alasan tutup: Stop Loss kena
+- Hasil: bersih -$951.13
 
 ### #2026113001 — 🎯 Sniper · Pola Chart (wedge falling) · Kaela Demo · Binance
 - Buka: 2026-11-30 08:15 WITA — BTC LONG @ 60,093.2 (SL 54,854.4), 10x
@@ -439,11 +445,4 @@ Diperbarui otomatis: 2026-12-05 06:33 WITA -- dari jurnal SEMUA sistem (Sniper/R
 - Konteks entry: partialTp=79054.17, wibowoRoute=demo, trailR=3, archivedAt=2026-10-30T03:00:17.006Z
 - Tutup: 2026-10-30 11:00 WITA @ 77,190.5 — Alasan tutup: Trailing stop kena -- SL yang ikut harga terbaik kesentuh, profit dikunci
 - Hasil: bersih -$7.21
-
-### #2026103010 — 🏹 Ranger · Fair Value Gap · Kaela Demo · Binance · slot fvg
-- Buka: ? — BTC LONG @ 77,170.5 (SL 77,460.8), 50x
-- Alasan buka: FVG Bounce -- harga pantul dari Fair Value Gap (zona belum keisi), deket zona (gak nge-chase)
-- Konteks entry: partialTp=79054.17, wibowoRoute=demo, trailR=3, archivedAt=2026-10-30T02:45:16.039Z
-- Tutup: 2026-10-30 10:45 WITA @ 77,396.8 — Alasan tutup: Trailing stop kena -- SL yang ikut harga terbaik kesentuh, profit dikunci
-- Hasil: bersih +$8.37
 

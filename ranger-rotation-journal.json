@@ -1,51 +1,12 @@
 {
-  "floating": {
-    "id": "ranger-rotasi-1796313619093",
-    "signalId": "2026120401",
-    "coin": "INJ",
-    "direction": "buy",
-    "patternType": "wedge_falling",
-    "sl": 5.527225,
-    "partialTp": 8.040550000000001,
-    "openedAt": "2026-12-03T16:00:19.093Z",
-    "wibowoRoute": "demo",
-    "exchange": "bybit",
-    "legs": {
-      "demo": {
-        "entryPrice": 6.365,
-        "qty": 1135.3,
-        "remainingQty": 1135.3,
-        "sl": 5.527225,
-        "risk": 0.8377750000000006,
-        "peak": 6.365,
-        "leverage": 7,
-        "margin": 1032.3626097568929,
-        "nilaiPosisi": 7226.538268298251,
-        "partialDone": false,
-        "realizedPnlUsd": 0,
-        "nativeSl": true,
-        "liquidationPrice": null,
-        "crossMargin": true
-      },
-      "real": null
-    },
-    "realRetry": {
-      "since": 1796313616151,
-      "alerted": [
-        1,
-        2
-      ],
-      "tries": 108,
-      "lastTry": 1796423412004
-    }
-  },
-  "lastScanCloseTime": 1796313599999,
-  "closedCount": 8,
+  "floating": null,
+  "lastScanCloseTime": 1796414399999,
+  "closedCount": 9,
   "stats": {
     "demo": {
       "wins": 1,
-      "losses": 6,
-      "totalPnlUsd": -2888.1141582000027
+      "losses": 7,
+      "totalPnlUsd": -3839.240115700003
     },
     "real": {
       "wins": 0,
@@ -58,6 +19,38 @@
     "count": 1
   },
   "history": [
+    {
+      "id": "ranger-rotasi-1796313619093",
+      "signalId": "2026120401",
+      "coin": "INJ",
+      "direction": "buy",
+      "patternType": "wedge_falling",
+      "openedAt": "2026-12-03T16:00:19.093Z",
+      "wibowoRoute": "demo",
+      "legs": {
+        "demo": {
+          "entryPrice": 6.365,
+          "qty": 1135.3,
+          "remainingQty": 1135.3,
+          "sl": 5.527225,
+          "risk": 0.8377750000000006,
+          "peak": 6.365,
+          "leverage": 7,
+          "margin": 1032.3626097568929,
+          "nilaiPosisi": 7226.538268298251,
+          "partialDone": false,
+          "realizedPnlUsd": 0,
+          "nativeSl": true,
+          "liquidationPrice": null,
+          "crossMargin": true,
+          "closedAt": "2026-12-04T22:45:12.836Z",
+          "exitPrice": 5.527225,
+          "pnlUsd": -951.1259575000006,
+          "reason": "SL"
+        },
+        "real": null
+      }
+    },
     {
       "id": "ranger-rotasi-1795636821071",
       "signalId": "2026112601",

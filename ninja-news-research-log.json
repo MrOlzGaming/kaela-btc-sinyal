@@ -801,5 +801,46 @@
     },
     "eurMaxMovePct": -0.027711065952333917,
     "reportSentAt": 1796311805547
+  },
+  {
+    "key": "2026-12-04T08:30",
+    "label": "NFP / Jobs Report (Nov)",
+    "timeMs": 1796391000000,
+    "eur": {
+      "base": 1.0821,
+      "m1": 1.0847,
+      "m2": 1.0851,
+      "m5": 1.0867,
+      "m10": 1.0867,
+      "m15": 1.0865,
+      "m30": 1.0852
+    },
+    "btc": {
+      "base": 52122,
+      "m1": 52478.44,
+      "m2": 52214.05,
+      "m5": 52439.19,
+      "m10": 52536.61,
+      "m15": 52509.65,
+      "m30": 51915
+    },
+    "signal": {
+      "dir": "long",
+      "sec": 3,
+      "eurMovePct": 0.15710193142963078
+    },
+    "trade": {
+      "skipped": "stray"
+    },
+    "realReady": {
+      "ok": false,
+      "balance": 0,
+      "minBalance": 7,
+      "notional": 0,
+      "leverage": 50,
+      "note": "saldo real $0.00 -> posisi $0.00 (lev 50x), di bawah minimum $15 -- perlu setoran dulu (saldo minimal ~$7)"
+    },
+    "eurMaxMovePct": 0.15710193142963078,
+    "reportSentAt": 1796392803232
   }
 ]

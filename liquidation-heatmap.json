@@ -1,36 +1,36 @@
 {
   "BTCUSDT": {
     "50000": {
-      "longLiquidatedUsd": 1732925.5115000005,
+      "longLiquidatedUsd": 3253800.374200001,
       "shortLiquidatedUsd": 0,
-      "longCount": 223,
+      "longCount": 375,
       "shortCount": 0,
       "firstSeen": 1796370797427,
-      "lastSeen": 1796372228885
+      "lastSeen": 1796373034689
     },
     "50250": {
-      "longLiquidatedUsd": 3441763.2548999987,
+      "longLiquidatedUsd": 3455513.202599999,
       "shortLiquidatedUsd": 0,
-      "longCount": 454,
+      "longCount": 457,
       "shortCount": 0,
       "firstSeen": 1796370630243,
-      "lastSeen": 1796372229138
+      "lastSeen": 1796372550590
     },
     "50500": {
       "longLiquidatedUsd": 3377850.6098000007,
-      "shortLiquidatedUsd": 21996.4713,
+      "shortLiquidatedUsd": 74059.34989999999,
       "longCount": 426,
-      "shortCount": 3,
+      "shortCount": 13,
       "firstSeen": 1796370609151,
-      "lastSeen": 1796371909554
+      "lastSeen": 1796373159360
     },
     "50750": {
       "longLiquidatedUsd": 4931016.468400006,
-      "shortLiquidatedUsd": 83596.08289999998,
+      "shortLiquidatedUsd": 204972.67759999997,
       "longCount": 662,
-      "shortCount": 17,
+      "shortCount": 23,
       "firstSeen": 1796300174349,
-      "lastSeen": 1796371647194
+      "lastSeen": 1796373165620
     },
     "51000": {
       "longLiquidatedUsd": 6383508.009600004,

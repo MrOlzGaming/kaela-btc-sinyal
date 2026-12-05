@@ -1,44 +1,52 @@
 {
   "BTCUSDT": {
-    "41000": {
-      "longLiquidatedUsd": 1456054.2653999997,
+    "40750": {
+      "longLiquidatedUsd": 1506137.9693000005,
       "shortLiquidatedUsd": 0,
-      "longCount": 149,
+      "longCount": 291,
+      "shortCount": 0,
+      "firstSeen": 1796476142417,
+      "lastSeen": 1796476231082
+    },
+    "41000": {
+      "longLiquidatedUsd": 3210548.366100001,
+      "shortLiquidatedUsd": 0,
+      "longCount": 461,
       "shortCount": 0,
       "firstSeen": 1796475349566,
-      "lastSeen": 1796475563066
+      "lastSeen": 1796476262065
     },
     "41250": {
-      "longLiquidatedUsd": 2597186.791399998,
-      "shortLiquidatedUsd": 0,
-      "longCount": 477,
-      "shortCount": 0,
+      "longLiquidatedUsd": 3038629.596399999,
+      "shortLiquidatedUsd": 89920.69889999999,
+      "longCount": 505,
+      "shortCount": 21,
       "firstSeen": 1796475001303,
-      "lastSeen": 1796475717362
+      "lastSeen": 1796476670861
     },
     "41500": {
-      "longLiquidatedUsd": 4158232.205600001,
-      "shortLiquidatedUsd": 9131.084100000002,
-      "longCount": 464,
-      "shortCount": 6,
+      "longLiquidatedUsd": 4176875.6640000003,
+      "shortLiquidatedUsd": 85952.239,
+      "longCount": 471,
+      "shortCount": 23,
       "firstSeen": 1796425779519,
-      "lastSeen": 1796475700445
+      "lastSeen": 1796476668514
     },
     "41750": {
       "longLiquidatedUsd": 5976161.110599994,
-      "shortLiquidatedUsd": 275733.6125000001,
+      "shortLiquidatedUsd": 503947.45870000013,
       "longCount": 804,
-      "shortCount": 31,
+      "shortCount": 78,
       "firstSeen": 1796425758190,
-      "lastSeen": 1796475776159
+      "lastSeen": 1796476555710
     },
     "42000": {
       "longLiquidatedUsd": 8711164.125499988,
-      "shortLiquidatedUsd": 108696.09400000001,
+      "shortLiquidatedUsd": 566618.4171999999,
       "longCount": 953,
-      "shortCount": 24,
+      "shortCount": 83,
       "firstSeen": 1796425753232,
-      "lastSeen": 1796475232266
+      "lastSeen": 1796476593204
     },
     "42250": {
       "longLiquidatedUsd": 7630832.774599998,

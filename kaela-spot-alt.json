@@ -1,8 +1,8 @@
 {
   "coins": {
     "ETHUSDT": {
-      "heldQty": 0.004123218254311856,
-      "totalInvestedCurrentCycle": 10,
+      "heldQty": 0.01114529566569324,
+      "totalInvestedCurrentCycle": 20,
       "cycleStartedAt": "2026-11-05T00:01:10.713Z",
       "totalRealizedCash": 0,
       "completedCycles": [],
@@ -12,12 +12,18 @@
           "usdAmount": 10,
           "price": 2425.29,
           "qty": 0.004123218254311856
+        },
+        {
+          "date": "2026-12-05T00:01:08.286Z",
+          "usdAmount": 10,
+          "price": 1424.08,
+          "qty": 0.007022077411381384
         }
       ]
     },
     "BNBUSDT": {
-      "heldQty": 0.013881369813573203,
-      "totalInvestedCurrentCycle": 10,
+      "heldQty": 0.03701666501994004,
+      "totalInvestedCurrentCycle": 20,
       "cycleStartedAt": "2026-11-05T00:01:10.713Z",
       "totalRealizedCash": 0,
       "completedCycles": [],
@@ -27,12 +33,18 @@
           "usdAmount": 10,
           "price": 720.39,
           "qty": 0.013881369813573203
+        },
+        {
+          "date": "2026-12-05T00:01:08.286Z",
+          "usdAmount": 10,
+          "price": 432.24,
+          "qty": 0.023135295206366834
         }
       ]
     },
     "XRPUSDT": {
-      "heldQty": 7.655795437145919,
-      "totalInvestedCurrentCycle": 10,
+      "heldQty": 21.204095125535027,
+      "totalInvestedCurrentCycle": 20,
       "cycleStartedAt": "2026-11-05T00:01:10.713Z",
       "totalRealizedCash": 0,
       "completedCycles": [],
@@ -42,12 +54,18 @@
           "usdAmount": 10,
           "price": 1.3062,
           "qty": 7.655795437145919
+        },
+        {
+          "date": "2026-12-05T00:01:08.286Z",
+          "usdAmount": 10,
+          "price": 0.7381,
+          "qty": 13.548299688389108
         }
       ]
     },
     "ADAUSDT": {
-      "heldQty": 50.65856129685917,
-      "totalInvestedCurrentCycle": 10,
+      "heldQty": 132.89540340212233,
+      "totalInvestedCurrentCycle": 20,
       "cycleStartedAt": "2026-11-05T00:01:10.713Z",
       "totalRealizedCash": 0,
       "completedCycles": [],
@@ -57,12 +75,18 @@
           "usdAmount": 10,
           "price": 0.1974,
           "qty": 50.65856129685917
+        },
+        {
+          "date": "2026-12-05T00:01:08.286Z",
+          "usdAmount": 10,
+          "price": 0.1216,
+          "qty": 82.23684210526316
         }
       ]
     },
     "LTCUSDT": {
-      "heldQty": 0.17774617845716317,
-      "totalInvestedCurrentCycle": 10,
+      "heldQty": 0.4736917244766956,
+      "totalInvestedCurrentCycle": 20,
       "cycleStartedAt": "2026-11-05T00:01:10.713Z",
       "totalRealizedCash": 0,
       "completedCycles": [],
@@ -72,12 +96,18 @@
           "usdAmount": 10,
           "price": 56.26,
           "qty": 0.17774617845716317
+        },
+        {
+          "date": "2026-12-05T00:01:08.286Z",
+          "usdAmount": 10,
+          "price": 33.79,
+          "qty": 0.29594554601953244
         }
       ]
     },
     "DOGEUSDT": {
-      "heldQty": 129.73533990659055,
-      "totalInvestedCurrentCycle": 10,
+      "heldQty": 342.45603763047905,
+      "totalInvestedCurrentCycle": 20,
       "cycleStartedAt": "2026-11-05T00:01:10.713Z",
       "totalRealizedCash": 0,
       "completedCycles": [],
@@ -87,12 +117,18 @@
           "usdAmount": 10,
           "price": 0.07708,
           "qty": 129.73533990659055
+        },
+        {
+          "date": "2026-12-05T00:01:08.286Z",
+          "usdAmount": 10,
+          "price": 0.04701,
+          "qty": 212.72069772388852
         }
       ]
     },
     "ZILUSDT": {
-      "heldQty": 5479.45205479452,
-      "totalInvestedCurrentCycle": 10,
+      "heldQty": 20382.581712022537,
+      "totalInvestedCurrentCycle": 20,
       "cycleStartedAt": "2026-11-05T00:01:10.713Z",
       "totalRealizedCash": 0,
       "completedCycles": [],
@@ -102,12 +138,18 @@
           "usdAmount": 10,
           "price": 0.001825,
           "qty": 5479.45205479452
+        },
+        {
+          "date": "2026-12-05T00:01:08.286Z",
+          "usdAmount": 10,
+          "price": 0.000671,
+          "qty": 14903.129657228017
         }
       ]
     },
     "TRXUSDT": {
-      "heldQty": 31.259768677711783,
-      "totalInvestedCurrentCycle": 10,
+      "heldQty": 68.82550872279067,
+      "totalInvestedCurrentCycle": 20,
       "cycleStartedAt": "2026-11-05T00:01:10.713Z",
       "totalRealizedCash": 0,
       "completedCycles": [],
@@ -117,12 +159,18 @@
           "usdAmount": 10,
           "price": 0.3199,
           "qty": 31.259768677711783
+        },
+        {
+          "date": "2026-12-05T00:01:08.286Z",
+          "usdAmount": 10,
+          "price": 0.2662,
+          "qty": 37.56574004507889
         }
       ]
     },
     "XLMUSDT": {
-      "heldQty": 59.55926146515783,
-      "totalInvestedCurrentCycle": 10,
+      "heldQty": 155.62074081193975,
+      "totalInvestedCurrentCycle": 20,
       "cycleStartedAt": "2026-11-05T00:01:10.713Z",
       "totalRealizedCash": 0,
       "completedCycles": [],
@@ -132,12 +180,18 @@
           "usdAmount": 10,
           "price": 0.1679,
           "qty": 59.55926146515783
+        },
+        {
+          "date": "2026-12-05T00:01:08.286Z",
+          "usdAmount": 10,
+          "price": 0.1041,
+          "qty": 96.06147934678194
         }
       ]
     },
     "SOLUSDT": {
-      "heldQty": 0.10458063166701527,
-      "totalInvestedCurrentCycle": 10,
+      "heldQty": 0.2781616071920977,
+      "totalInvestedCurrentCycle": 20,
       "cycleStartedAt": "2026-11-05T00:01:10.713Z",
       "totalRealizedCash": 0,
       "completedCycles": [],
@@ -147,11 +201,33 @@
           "usdAmount": 10,
           "price": 95.62,
           "qty": 0.10458063166701527
+        },
+        {
+          "date": "2026-12-05T00:01:08.286Z",
+          "usdAmount": 10,
+          "price": 57.61,
+          "qty": 0.17358097552508245
         }
       ]
     }
   },
-  "lastBuyMonthKey": "2026-11",
+  "lastBuyMonthKey": "2026-12",
   "halvingStopNotified": false,
-  "pendingLiveSell": null
+  "pendingLiveSell": null,
+  "pendingLiveBuy": {
+    "monthKey": "2026-12",
+    "amounts": {
+      "ETHUSDT": 10,
+      "BNBUSDT": 10,
+      "XRPUSDT": 10,
+      "ADAUSDT": 10,
+      "LTCUSDT": 10,
+      "DOGEUSDT": 10,
+      "ZILUSDT": 10,
+      "TRXUSDT": 10,
+      "XLMUSDT": 10,
+      "SOLUSDT": 10
+    },
+    "createdAt": "2026-12-05T00:01:08.286Z"
+  }
 }

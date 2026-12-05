@@ -213,21 +213,5 @@
   },
   "lastBuyMonthKey": "2026-12",
   "halvingStopNotified": false,
-  "pendingLiveSell": null,
-  "pendingLiveBuy": {
-    "monthKey": "2026-12",
-    "amounts": {
-      "ETHUSDT": 10,
-      "BNBUSDT": 10,
-      "XRPUSDT": 10,
-      "ADAUSDT": 10,
-      "LTCUSDT": 10,
-      "DOGEUSDT": 10,
-      "ZILUSDT": 10,
-      "TRXUSDT": 10,
-      "XLMUSDT": 10,
-      "SOLUSDT": 10
-    },
-    "createdAt": "2026-12-05T00:01:08.286Z"
-  }
+  "pendingLiveSell": null
 }

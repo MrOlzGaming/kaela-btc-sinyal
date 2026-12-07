@@ -4884,5 +4884,12 @@
     "price": 47619.13,
     "burstUsd": 1072889.9849999994,
     "burstCount": 135
+  },
+  {
+    "timestamp": "2026-12-07T13:46:13.433Z",
+    "type": "exhaustion",
+    "side": "long",
+    "price": 46678.9,
+    "peakUsd": 1239579.9333
   }
 ]

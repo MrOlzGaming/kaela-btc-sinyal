@@ -1,18 +1,18 @@
 {
   "regression": {
-    "dateKey": "2026-12-08",
-    "at": "2026-12-07T19:00:56.365Z",
+    "dateKey": "2026-12-09",
+    "at": "2026-12-08T19:01:10.943Z",
     "passed": 109,
     "failed": 0,
     "ok": true,
     "summary": "109 lolos, 0 gagal",
     "exitCode": 0,
-    "durationSec": 7,
-    "tail": "  OK   Kalkulator: likuidasi selalu di belakang SL (penyangga maintenance margin)\n  OK   Kalender: level dampak SEDANG/TINGGI/FINAL BOSS kebaca bener\n  OK   Kalender: Medium masuk + kamus nama/kepanjangan/arti + pesan rapi\n\n109 lolos, 0 gagal (dari 2026-12-07 test run)\n"
+    "durationSec": 6,
+    "tail": "  OK   Kalkulator: likuidasi selalu di belakang SL (penyangga maintenance margin)\n  OK   Kalender: level dampak SEDANG/TINGGI/FINAL BOSS kebaca bener\n  OK   Kalender: Medium masuk + kamus nama/kepanjangan/arti + pesan rapi\n\n109 lolos, 0 gagal (dari 2026-12-08 test run)\n"
   },
   "bingxApi": {
     "lastRunDateKey": null,
-    "at": "2026-12-08T18:46:03.354Z",
+    "at": "2026-12-08T19:01:10.943Z",
     "ok": false,
     "executorHash": "e5ab75f88bdcf857",
     "verifiedAt": "2026-10-09T20:31:00.456Z",
@@ -21,6 +21,6 @@
     "failedNames": null,
     "aborted": true,
     "exitCode": 3,
-    "tail": "DEMO VST -- harga 47573.3, saldo 304272.2997 VST, stepSize 0.0001, minNotional $2, pricePrecision 1\n⛔ Akun demo lagi ada posisi -- berhenti, jangan campur. Posisi: LONG 3.0889\n"
+    "tail": "DEMO VST -- harga 47615.4, saldo 304272.2997 VST, stepSize 0.0001, minNotional $2, pricePrecision 1\n⛔ Akun demo lagi ada posisi -- berhenti, jangan campur. Posisi: LONG 3.0889\n"
   }
 }

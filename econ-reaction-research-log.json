@@ -2000,5 +2000,31 @@
       "binanceGlobalLongPct": 58.29,
       "topVsGlobalGap": 1.62
     }
+  },
+  {
+    "recordedAt": "2026-12-09T19:35:03.617Z",
+    "key": "2026-12-09T14:30:00-05:00__FOMC Press Conference",
+    "title": "FOMC Press Conference",
+    "timeMs": 1796844600000,
+    "actual": null,
+    "forecast": "-",
+    "previous": "-",
+    "conclusionLabel": "NETRAL ↔️",
+    "expectedDirection": null,
+    "dxyChangePct": -0.0219,
+    "btcBefore": 49493.3,
+    "btcAfter": 49584.2,
+    "btcReactionPct": 0.1837,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": -0.0000825984083403,
+      "openInterest": 32675.23610000013,
+      "longAccountPct": 57.63,
+      "shortAccountPct": 42.37,
+      "fearGreed": 5,
+      "binanceTopLongPct": 60.58,
+      "binanceGlobalLongPct": 57.67,
+      "topVsGlobalGap": 2.91
+    }
   }
 ]

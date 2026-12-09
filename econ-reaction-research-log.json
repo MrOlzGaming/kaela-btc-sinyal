@@ -1922,5 +1922,83 @@
       "binanceGlobalLongPct": 79.46,
       "topVsGlobalGap": -12.76
     }
+  },
+  {
+    "recordedAt": "2026-12-09T19:05:03.762Z",
+    "key": "2026-12-09T14:00:00-05:00__Federal Funds Rate",
+    "title": "Federal Funds Rate",
+    "timeMs": 1796842800000,
+    "actual": null,
+    "forecast": "4.25%",
+    "previous": "4.00%",
+    "conclusionLabel": "❓ DATA ACTUAL BELUM ADA",
+    "expectedDirection": null,
+    "dxyChangePct": -0.0076,
+    "btcBefore": 50873.5,
+    "btcAfter": 50213.8,
+    "btcReactionPct": -1.2967,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": -0.000101342498585,
+      "openInterest": 32987.073100000096,
+      "longAccountPct": 58.51,
+      "shortAccountPct": 41.49,
+      "fearGreed": 5,
+      "binanceTopLongPct": 59.91,
+      "binanceGlobalLongPct": 58.29,
+      "topVsGlobalGap": 1.62
+    }
+  },
+  {
+    "recordedAt": "2026-12-09T19:05:17.531Z",
+    "key": "2026-12-09T14:00:00-05:00__FOMC Economic Projections",
+    "title": "FOMC Economic Projections",
+    "timeMs": 1796842800000,
+    "actual": null,
+    "forecast": "-",
+    "previous": "-",
+    "conclusionLabel": "NETRAL ↔️",
+    "expectedDirection": null,
+    "dxyChangePct": -0.0076,
+    "btcBefore": 50873.5,
+    "btcAfter": 50213.8,
+    "btcReactionPct": -1.2967,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": -0.000101342498585,
+      "openInterest": 32987.073100000096,
+      "longAccountPct": 58.51,
+      "shortAccountPct": 41.49,
+      "fearGreed": 5,
+      "binanceTopLongPct": 59.91,
+      "binanceGlobalLongPct": 58.29,
+      "topVsGlobalGap": 1.62
+    }
+  },
+  {
+    "recordedAt": "2026-12-09T19:05:26.624Z",
+    "key": "2026-12-09T14:00:00-05:00__FOMC Statement",
+    "title": "FOMC Statement",
+    "timeMs": 1796842800000,
+    "actual": null,
+    "forecast": "-",
+    "previous": "-",
+    "conclusionLabel": "NETRAL ↔️",
+    "expectedDirection": null,
+    "dxyChangePct": -0.0067,
+    "btcBefore": 50873.5,
+    "btcAfter": 50076.8,
+    "btcReactionPct": -1.566,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": -0.000101342498585,
+      "openInterest": 32987.073100000096,
+      "longAccountPct": 58.51,
+      "shortAccountPct": 41.49,
+      "fearGreed": 5,
+      "binanceTopLongPct": 59.91,
+      "binanceGlobalLongPct": 58.29,
+      "topVsGlobalGap": 1.62
+    }
   }
 ]

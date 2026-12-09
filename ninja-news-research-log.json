@@ -842,5 +842,44 @@
     },
     "eurMaxMovePct": 0.15710193142963078,
     "reportSentAt": 1796392803232
+  },
+  {
+    "key": "2026-12-09T14:00",
+    "label": "FOMC Rate Decision + SEP",
+    "timeMs": 1796842800000,
+    "eur": {
+      "base": 1.0869,
+      "s5": 1.0867,
+      "m1": 1.0855,
+      "m2": 1.085,
+      "m5": 1.0841,
+      "m10": 1.083,
+      "m15": 1.0815,
+      "m30": 1.0825
+    },
+    "btc": {
+      "base": 50919.23,
+      "s5": 50616.87,
+      "m1": 50545.48,
+      "m2": 50699.05,
+      "m5": 50275.67,
+      "m10": 49919.46,
+      "m15": 49653.37,
+      "m30": 49529.37
+    },
+    "signal": {
+      "none": true
+    },
+    "trade": null,
+    "realReady": {
+      "ok": false,
+      "balance": 0,
+      "minBalance": 7,
+      "notional": 0,
+      "leverage": 50,
+      "note": "saldo real $0.00 -> posisi $0.00 (lev 50x), di bawah minimum $15 -- perlu setoran dulu (saldo minimal ~$7)"
+    },
+    "eurMaxMovePct": -0.0920047842487708,
+    "reportSentAt": 1796844603859
   }
 ]

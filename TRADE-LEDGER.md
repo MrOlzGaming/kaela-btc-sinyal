@@ -1,6 +1,6 @@
 # 📒 Buku Besar Trading Kaela (otomatis)
 
-Diperbarui otomatis: 2026-12-10 03:33 WITA -- dari jurnal SEMUA sistem (Sniper/Ranger/Ninja, demo & real, semua exchange). JANGAN diedit manual (ketimpa tiap 15 menit). Data mesin: `trade-ledger.json`.
+Diperbarui otomatis: 2026-12-10 03:48 WITA -- dari jurnal SEMUA sistem (Sniper/Ranger/Ninja, demo & real, semua exchange). JANGAN diedit manual (ketimpa tiap 15 menit). Data mesin: `trade-ledger.json`.
 
 ## Ringkasan per metode (trade yang udah tutup)
 
@@ -18,16 +18,22 @@ Diperbarui otomatis: 2026-12-10 03:33 WITA -- dari jurnal SEMUA sistem (Sniper/R
 - **🏹 Ranger · Posisi manual/adopsi · Kaela Demo (Binance)**: 1 trade, menang 0/0, bersih ? (1 PnL gak kebaca)
 - **🏹 Ranger · Posisi manual/adopsi · Olan Real (Binance)**: 18 trade, menang 8/18 (44%), bersih +$77.02
 - **🏹 Ranger · Posisi manual/adopsi · Olan Real (MEXC)**: 3 trade, menang 1/1 (100%), bersih +$0.00 (2 PnL gak kebaca)
-- **🏹 Ranger · Scalp Rilis Data · Kaela Demo (Binance)**: 1 trade, menang 1/1 (100%), bersih +$0.65
+- **🏹 Ranger · Scalp Rilis Data · Kaela Demo (Binance)**: 2 trade, menang 2/2 (100%), bersih +$14.48
 - **🥷 Ninja · Exhaustion · Kaela Demo (BingX)**: 9 trade, menang 3/9 (33%), bersih -$53.40
 - **🥷 Ninja · Mean Reversion · Kaela Demo (BingX)**: 2 trade, menang 1/2 (50%), bersih +$3.72
 
-## Posisi terbuka (2)
+## Posisi terbuka (1)
 
-- 🏹 Ranger · Scalp Rilis Data · Kaela Demo · Binance · BTC SHORT @ 50,366.7 (SL 51,375.6) sejak 2026-12-10 03:05 WITA
 - 🌾 Farmer · Pola Chart (grid tangga) · Olan Demo · BingX · BTCUSDT LONG @ 82,919.3 (SL ?) sejak 2026-10-11 09:01 WITA
 
 ## Trade terakhir (60 terbaru)
+
+### #2026121001 — 🏹 Ranger · Scalp Rilis Data · Kaela Demo · Binance
+- Buka: 2026-12-10 03:05 WITA — BTC SHORT @ 50,366.7 (SL 51,375.6), 39x
+- Alasan buka: Reaksi Kalender Ekonomi -- BTC bereaksi searah abis rilis data high-impact, ikut kelanjutannya (exit paksa ~30 menit, jendela tervalidasi backtest)
+- Konteks entry: exchange=binance, originalSl=51375.564, partialTp=48353.472, qty=0.025, leverage=39, marginUsd=33.209555, nilaiPosisi=1295.1727, partialDone=false, remainingFraction=1, realizedPnlUsd=0, manualReason=Scalp otomatis abis rilis data ekonomi high-impact (Pernyataan FOMC) -- BTC bereaksi turun duluan, exit paksa ~30 menit (lihat backtest/econReactionBacktest.js)., smartMoneyGapAtEntry=1.72
+- Tutup: 2026-12-10 03:40 WITA @ 49,813.6 — Alasan tutup: MANUAL
+- Hasil: bersih +$13.83
 
 ### #2026120401 — 🏹 Ranger · Pola Chart (wedge falling) · Kaela Demo · Bybit · slot rotasi
 - Buka: 2026-12-04 00:00 WITA — INJ LONG @ 6.365 (SL 5.52722), 7x
@@ -439,11 +445,4 @@ Diperbarui otomatis: 2026-12-10 03:33 WITA -- dari jurnal SEMUA sistem (Sniper/R
 - Konteks entry: partialTp=79054.17, wibowoRoute=demo, trailR=3, archivedAt=2026-10-30T03:15:16.552Z
 - Tutup: 2026-10-30 11:15 WITA @ 77,211 — Alasan tutup: Trailing stop kena -- SL yang ikut harga terbaik kesentuh, profit dikunci
 - Hasil: bersih +$0.76
-
-### #2026103011 — 🏹 Ranger · Fair Value Gap · Kaela Demo · Binance · slot fvg
-- Buka: ? — BTC LONG @ 77,385.5 (SL 77,460.8), 50x
-- Alasan buka: FVG Bounce -- harga pantul dari Fair Value Gap (zona belum keisi), deket zona (gak nge-chase)
-- Konteks entry: partialTp=79054.17, wibowoRoute=demo, trailR=3, archivedAt=2026-10-30T03:00:17.006Z
-- Tutup: 2026-10-30 11:00 WITA @ 77,190.5 — Alasan tutup: Trailing stop kena -- SL yang ikut harga terbaik kesentuh, profit dikunci
-- Hasil: bersih -$7.21
 

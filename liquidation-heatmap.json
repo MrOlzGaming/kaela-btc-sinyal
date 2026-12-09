@@ -281,36 +281,36 @@
       "lastSeen": 1796825831165
     },
     "49500": {
-      "longLiquidatedUsd": 4064257.398000002,
+      "longLiquidatedUsd": 4553193.632100002,
       "shortLiquidatedUsd": 2630890.3768,
-      "longCount": 630,
+      "longCount": 680,
       "shortCount": 243,
       "firstSeen": 1796407238379,
-      "lastSeen": 1796827030310
+      "lastSeen": 1796843702483
     },
     "49750": {
-      "longLiquidatedUsd": 3368363.8426000047,
+      "longLiquidatedUsd": 4400133.882500004,
       "shortLiquidatedUsd": 1836098.7877000002,
-      "longCount": 431,
+      "longCount": 526,
       "shortCount": 238,
       "firstSeen": 1796407219456,
-      "lastSeen": 1796826617771
+      "lastSeen": 1796843425759
     },
     "50000": {
-      "longLiquidatedUsd": 4192128.2738000015,
-      "shortLiquidatedUsd": 1492997.0863000005,
-      "longCount": 569,
-      "shortCount": 252,
+      "longLiquidatedUsd": 4691568.009899999,
+      "shortLiquidatedUsd": 1654233.5143000006,
+      "longCount": 614,
+      "shortCount": 283,
       "firstSeen": 1796370797427,
-      "lastSeen": 1796827590189
+      "lastSeen": 1796843727810
     },
     "50250": {
-      "longLiquidatedUsd": 6036264.310300001,
-      "shortLiquidatedUsd": 1738294.0196999994,
-      "longCount": 716,
-      "shortCount": 176,
+      "longLiquidatedUsd": 6432787.682700001,
+      "shortLiquidatedUsd": 1762780.5774999994,
+      "longCount": 751,
+      "shortCount": 186,
       "firstSeen": 1796370630243,
-      "lastSeen": 1796842873826
+      "lastSeen": 1796843350129
     },
     "50500": {
       "longLiquidatedUsd": 5819520.548000004,
@@ -322,11 +322,11 @@
     },
     "50750": {
       "longLiquidatedUsd": 6017776.335200005,
-      "shortLiquidatedUsd": 1756854.0298000006,
+      "shortLiquidatedUsd": 1757311.6945000007,
       "longCount": 827,
-      "shortCount": 264,
+      "shortCount": 266,
       "firstSeen": 1796300174349,
-      "lastSeen": 1796842809825
+      "lastSeen": 1796842918619
     },
     "51000": {
       "longLiquidatedUsd": 7484812.7380000055,

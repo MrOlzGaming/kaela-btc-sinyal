@@ -12,7 +12,7 @@
   },
   "bingxApi": {
     "lastRunDateKey": null,
-    "at": "2026-12-10T08:15:54.302Z",
+    "at": "2026-12-10T08:31:00.957Z",
     "ok": false,
     "executorHash": "e5ab75f88bdcf857",
     "verifiedAt": "2026-10-09T20:31:00.456Z",
@@ -21,6 +21,6 @@
     "failedNames": null,
     "aborted": true,
     "exitCode": 3,
-    "tail": "DEMO VST -- harga 48161.1, saldo 304272.2997 VST, stepSize 0.0001, minNotional $2, pricePrecision 1\n⛔ Akun demo lagi ada posisi -- berhenti, jangan campur. Posisi: LONG 3.0889\n"
+    "tail": "DEMO VST -- harga 48220.9, saldo 304272.2997 VST, stepSize 0.0001, minNotional $2, pricePrecision 1\n⛔ Akun demo lagi ada posisi -- berhenti, jangan campur. Posisi: LONG 3.0889\n"
   }
 }

@@ -881,5 +881,48 @@
     },
     "eurMaxMovePct": -0.0920047842487708,
     "reportSentAt": 1796844603859
+  },
+  {
+    "key": "2026-12-10T08:30",
+    "label": "CPI AS (Nov) + Jobless Claims",
+    "timeMs": 1796909400000,
+    "eur": {
+      "base": 1.086,
+      "s5": 1.087,
+      "m1": 1.0851,
+      "m2": 1.0844,
+      "m5": 1.0849,
+      "m10": 1.0847,
+      "m15": 1.0849,
+      "m30": 1.0842
+    },
+    "btc": {
+      "base": 48510.64,
+      "s5": 48608.49,
+      "m1": 48144.33,
+      "m2": 48228,
+      "m5": 48040.78,
+      "m10": 48136.09,
+      "m15": 48065.42,
+      "m30": 48148.17
+    },
+    "signal": {
+      "dir": "long",
+      "sec": 6,
+      "eurMovePct": 0.11970534069980264
+    },
+    "trade": {
+      "skipped": "stray"
+    },
+    "realReady": {
+      "ok": false,
+      "balance": 0,
+      "minBalance": 7,
+      "notional": 0,
+      "leverage": 50,
+      "note": "saldo real $0.00 -> posisi $0.00 (lev 50x), di bawah minimum $15 -- perlu setoran dulu (saldo minimal ~$7)"
+    },
+    "eurMaxMovePct": 0.11970534069980264,
+    "reportSentAt": 1796911203691
   }
 ]

@@ -2130,5 +2130,31 @@
       "binanceGlobalLongPct": 68.21,
       "topVsGlobalGap": -7.04
     }
+  },
+  {
+    "recordedAt": "2026-12-11T19:05:21.144Z",
+    "key": "2026-12-11T14:00:00-05:00__FOMC Member Waller Speaks",
+    "title": "FOMC Member Waller Speaks",
+    "timeMs": 1797015600000,
+    "actual": null,
+    "forecast": "-",
+    "previous": "-",
+    "conclusionLabel": "NETRAL ↔️",
+    "expectedDirection": null,
+    "dxyChangePct": 0.0038,
+    "btcBefore": 46716.7,
+    "btcAfter": 46783.8,
+    "btcReactionPct": 0.1436,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": -0.0000427698556576,
+      "openInterest": 30971.352300000082,
+      "longAccountPct": 68.25,
+      "shortAccountPct": 31.75,
+      "fearGreed": 5,
+      "binanceTopLongPct": 62.52,
+      "binanceGlobalLongPct": 69.55,
+      "topVsGlobalGap": -7.03
+    }
   }
 ]

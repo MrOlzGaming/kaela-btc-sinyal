@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T19:33:34.495Z",
+ "updatedAt": "2026-12-11T19:48:40.065Z",
  "count": 75,
  "trades": [
   {
@@ -16,19 +16,19 @@
    "direction": "LONG",
    "entry": 46787.1,
    "sl": 45850.96599999999,
-   "exit": null,
+   "exit": 46608.8,
    "qty": null,
    "leverage": 39,
    "marginUsd": 68.41149291169232,
    "openedAt": "2026-12-11T19:05:18.293Z",
-   "closedAt": null,
-   "status": "terbuka",
+   "closedAt": "2026-12-11T19:40:09.883Z",
+   "status": "tutup",
    "grossUsd": null,
    "feeUsd": null,
-   "netUsd": null,
+   "netUsd": -10.163099999999751,
    "reasonOpen": "Reaksi Kalender Ekonomi -- BTC bereaksi searah abis rilis data high-impact, ikut kelanjutannya (exit paksa ~30 menit, jendela tervalidasi backtest)",
-   "reasonCloseCode": null,
-   "reasonClose": null,
+   "reasonCloseCode": "MANUAL",
+   "reasonClose": "MANUAL",
    "legacyFile": "nyopet-journal.json",
    "context": {
     "id": "ranger-demo-1797015918293",
@@ -36,7 +36,7 @@
     "asset": "btc",
     "exchange": "binance",
     "direction": "buy",
-    "status": "floating",
+    "status": "closed_sl",
     "mode": "econ_reaction",
     "patternType": "econ_reaction",
     "entryPrice": 46787.1,
@@ -53,7 +53,12 @@
     "realizedPnlUsd": 0,
     "triggeredAt": "2026-12-11T19:05:18.293Z",
     "manualReason": "Scalp otomatis abis rilis data ekonomi high-impact (FOMC Member Waller Speaks) -- BTC bereaksi naik duluan, exit paksa ~30 menit (lihat backtest/econReactionBacktest.js).",
-    "smartMoneyGapAtEntry": -7
+    "smartMoneyGapAtEntry": -7,
+    "exitPrice": 46608.8,
+    "pnlUsd": -10.163099999999751,
+    "pnlPct": -14.85583718092309,
+    "closeReason": "MANUAL",
+    "closedAt": "2026-12-11T19:40:09.883Z"
    }
   },
   {

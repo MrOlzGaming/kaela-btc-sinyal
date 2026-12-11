@@ -95,7 +95,7 @@
       "asset": "btc",
       "exchange": "binance",
       "direction": "buy",
-      "status": "floating",
+      "status": "closed_sl",
       "mode": "econ_reaction",
       "patternType": "econ_reaction",
       "entryPrice": 46787.1,
@@ -112,13 +112,18 @@
       "realizedPnlUsd": 0,
       "triggeredAt": "2026-12-11T19:05:18.293Z",
       "manualReason": "Scalp otomatis abis rilis data ekonomi high-impact (FOMC Member Waller Speaks) -- BTC bereaksi naik duluan, exit paksa ~30 menit (lihat backtest/econReactionBacktest.js).",
-      "smartMoneyGapAtEntry": -7
+      "smartMoneyGapAtEntry": -7,
+      "exitPrice": 46608.8,
+      "pnlUsd": -10.163099999999751,
+      "pnlPct": -14.85583718092309,
+      "closeReason": "MANUAL",
+      "closedAt": "2026-12-11T19:40:09.883Z"
     }
   ],
   "demoEraStartedAt": "2026-09-19T14:35:00.000Z",
   "demoEraNote": "Restart total 19 Sep 2026 atas permintaan Olan (\"bersihkan jurnal, fresh kayak aplikasi baru\") -- akun demo Binance di-reset Olan sendiri lewat UI (USDT $5.000 + USDC $5.000 bersih, posisi 0), jurnal lokal disamain. Riwayat lama diarsipkan ke .KAELA-TRASH/2026-09-19-journal-reset/, bukan dihapus.",
   "watchZoneByAsset": {},
-  "balanceUsdc": 4378.35448149,
+  "balanceUsdc": 4434.0686883,
   "balanceUsdt": 5000,
   "mexcBalanceUsdc": 9.48e-9,
   "fedGridLastProcessed": "FOMC 2026-12-09"

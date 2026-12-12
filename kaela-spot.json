@@ -1,6 +1,6 @@
 {
-  "btcHeld": 0.003015762233182149,
-  "totalInvestedCurrentCycle": 190,
+  "btcHeld": 0.003119715211507745,
+  "totalInvestedCurrentCycle": 195,
   "cycleStartedAt": "2026-10-27T23:46:44.808Z",
   "totalRealizedCash": 0,
   "completedCycles": [],
@@ -232,7 +232,18 @@
       "usdAmount": 5,
       "price": 46675,
       "btcBought": 0.00010712372790573112
+    },
+    {
+      "date": "2026-12-12T16:01:12.362Z",
+      "usdAmount": 5,
+      "price": 48098.67,
+      "btcBought": 0.00010395297832559612
     }
   ],
-  "lastBuyDateKey": "2026-12-12"
+  "lastBuyDateKey": "2026-12-13",
+  "pendingLiveBuy": {
+    "dateKey": "2026-12-13",
+    "usdAmount": 5,
+    "createdAt": "2026-12-12T16:01:12.362Z"
+  }
 }

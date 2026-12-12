@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T07:49:34.537Z",
- "count": 75,
+ "updatedAt": "2026-12-12T08:03:41.807Z",
+ "count": 76,
  "trades": [
   {
    "key": "ranger|ranger-demo-1797015918293|demo",
@@ -2489,6 +2489,46 @@
     "pnlPct": 0,
     "closeReason": "OFFLINE",
     "closedAt": "2026-09-07T21:12:00.659Z"
+   }
+  },
+  {
+   "key": "ranger|ranger-btc-dual-1797062415075|demo",
+   "system": "🏹 Ranger",
+   "systemKey": "ranger",
+   "id": "ranger-btc-dual-1797062415075",
+   "signalId": "2026121201",
+   "account": "Kaela Demo",
+   "mode": "demo",
+   "exchange": "Binance",
+   "asset": "BTC",
+   "patternType": "wedge_falling",
+   "direction": "LONG",
+   "entry": 47462.4625,
+   "sl": 40628.70565,
+   "exit": null,
+   "qty": 0.056,
+   "leverage": 6,
+   "marginUsd": 443.40686883000006,
+   "openedAt": null,
+   "closedAt": null,
+   "status": "terbuka",
+   "grossUsd": null,
+   "feeUsd": null,
+   "netUsd": null,
+   "reasonOpen": "Chart Pattern (Falling Wedge) -- breakout wedge turun terkonfirmasi",
+   "reasonCloseCode": null,
+   "reasonClose": null,
+   "slot": "pattern",
+   "context": {
+    "id": "ranger-btc-dual-1797062415075",
+    "signalId": "2026121201",
+    "direction": "buy",
+    "patternType": "wedge_falling",
+    "sl": 40628.70565,
+    "partialTp": 61216.938699999984,
+    "wibowoRoute": "demo",
+    "trailR": 3,
+    "triggeredAt": "2026-12-12T08:00:15.075Z"
    }
   },
   {

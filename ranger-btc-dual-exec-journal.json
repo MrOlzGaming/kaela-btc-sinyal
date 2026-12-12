@@ -1,6 +1,39 @@
 {
   "pattern": {
-    "floating": null,
+    "floating": {
+      "id": "ranger-btc-dual-1797062415075",
+      "signalId": "2026121201",
+      "direction": "buy",
+      "patternType": "wedge_falling",
+      "sl": 40628.70565,
+      "partialTp": 61216.938699999984,
+      "wibowoRoute": "demo",
+      "trailR": 3,
+      "manualReason": null,
+      "triggeredAt": "2026-12-12T08:00:15.075Z",
+      "demo": {
+        "entryPrice": 47462.4625,
+        "qty": 0.056,
+        "leverage": 6,
+        "margin": 443.40686883000006,
+        "nilaiPosisi": 2660.4412129800003,
+        "currentSl": 40628.70565,
+        "partialDone": false,
+        "remainingFraction": 1,
+        "realizedPnlUsd": 0,
+        "refEntryPrice": 47491.45,
+        "venueGapPct": -0.0610373025039152
+      },
+      "real": null,
+      "realRetry": {
+        "since": 1797062412881,
+        "alerted": [
+          1
+        ],
+        "tries": 1,
+        "lastTry": 1797062412881
+      }
+    },
     "closedCount": 2,
     "stats": {
       "demo": {
@@ -15,7 +48,7 @@
       }
     },
     "dailySignalSeq": {
-      "dayKey": "20261126",
+      "dayKey": "20261212",
       "count": 1
     },
     "history": [

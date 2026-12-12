@@ -23,7 +23,7 @@
         "realizedPnlUsd": 0,
         "refEntryPrice": 47491.45,
         "venueGapPct": -0.0610373025039152,
-        "peak": 47691.4
+        "peak": 47739.6
       },
       "real": null,
       "realRetry": {
@@ -31,8 +31,8 @@
         "alerted": [
           1
         ],
-        "tries": 20,
-        "lastTry": 1797079512292
+        "tries": 21,
+        "lastTry": 1797080412774
       }
     },
     "closedCount": 2,

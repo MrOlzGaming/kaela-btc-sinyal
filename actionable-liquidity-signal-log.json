@@ -5465,5 +5465,13 @@
     "side": "short",
     "price": 47542.39,
     "peakUsd": 1502172.3736000003
+  },
+  {
+    "timestamp": "2026-12-12T09:16:05.372Z",
+    "type": "burst",
+    "side": "short",
+    "price": 47705.59,
+    "burstUsd": 1075734.4676,
+    "burstCount": 82
   }
 ]

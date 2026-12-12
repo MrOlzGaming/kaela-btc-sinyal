@@ -1,5 +1,9 @@
 {
-  "lastBurstSide": "short",
-  "lastBurstAt": "2026-12-12T15:31:17.202Z",
-  "burstEpisode": null
+  "lastBurstSide": "long",
+  "lastBurstAt": "2026-12-12T17:01:14.369Z",
+  "burstEpisode": {
+    "side": "long",
+    "startedAt": 1797094874369,
+    "peakUsd": 319375.87879999995
+  }
 }

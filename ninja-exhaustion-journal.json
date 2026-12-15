@@ -1,5 +1,9 @@
 {
-  "episode": null,
+  "episode": {
+    "side": "short",
+    "startedAt": 1797328083021,
+    "peakUsd": 1031747.7542000001
+  },
   "floating": null,
   "closedCount": 9,
   "signals": 309,

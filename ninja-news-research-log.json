@@ -924,5 +924,46 @@
     },
     "eurMaxMovePct": 0.11970534069980264,
     "reportSentAt": 1796911203691
+  },
+  {
+    "key": "2026-12-15T08:30",
+    "label": "PPI (Nov)",
+    "timeMs": 1797341400000,
+    "eur": {
+      "base": 1.0741,
+      "s5": 1.0742,
+      "s10": 1.0741,
+      "m1": 1.0741,
+      "m2": 1.0742,
+      "m5": 1.0745,
+      "m10": 1.0744,
+      "m15": 1.0743,
+      "m30": 1.0742
+    },
+    "btc": {
+      "base": 45815.17,
+      "s5": 45916.7,
+      "s10": 45756.23,
+      "m1": 45696.83,
+      "m2": 45730.66,
+      "m5": 45770.87,
+      "m10": 45705.88,
+      "m15": 45864.67,
+      "m30": 45813.06
+    },
+    "signal": {
+      "none": true
+    },
+    "trade": null,
+    "realReady": {
+      "ok": false,
+      "balance": 0,
+      "minBalance": 7,
+      "notional": 0,
+      "leverage": 50,
+      "note": "saldo real $0.00 -> posisi $0.00 (lev 50x), di bawah minimum $15 -- perlu setoran dulu (saldo minimal ~$7)"
+    },
+    "eurMaxMovePct": 0.009310120100548271,
+    "reportSentAt": 1797343203641
   }
 ]

@@ -2156,5 +2156,57 @@
       "binanceGlobalLongPct": 69.55,
       "topVsGlobalGap": -7.03
     }
+  },
+  {
+    "recordedAt": "2026-12-15T13:35:03.509Z",
+    "key": "2026-12-15T08:30:00-05:00__Core PPI m/m",
+    "title": "Core PPI m/m",
+    "timeMs": 1797341400000,
+    "actual": "0.4",
+    "forecast": "0.2%",
+    "previous": "0.3%",
+    "conclusionLabel": "HAWKISH 📉",
+    "expectedDirection": "tertekan",
+    "dxyChangePct": 0.0038,
+    "btcBefore": 45739.9,
+    "btcAfter": 45712.4,
+    "btcReactionPct": -0.0601,
+    "divergence": false,
+    "positioningBefore": {
+      "fundingRate": -0.0000384975986632,
+      "openInterest": 31115.775000000103,
+      "longAccountPct": 71.26,
+      "shortAccountPct": 28.74,
+      "fearGreed": 5,
+      "binanceTopLongPct": 64.78,
+      "binanceGlobalLongPct": 71.94,
+      "topVsGlobalGap": -7.16
+    }
+  },
+  {
+    "recordedAt": "2026-12-15T13:35:03.600Z",
+    "key": "2026-12-15T08:30:00-05:00__PPI m/m",
+    "title": "PPI m/m",
+    "timeMs": 1797341400000,
+    "actual": "-0.1",
+    "forecast": "-0.1%",
+    "previous": "0.3%",
+    "conclusionLabel": "NETRAL ↔️",
+    "expectedDirection": null,
+    "dxyChangePct": 0.0038,
+    "btcBefore": 45739.9,
+    "btcAfter": 45720.1,
+    "btcReactionPct": -0.0433,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": -0.0000384975986632,
+      "openInterest": 31115.775000000103,
+      "longAccountPct": 71.26,
+      "shortAccountPct": 28.74,
+      "fearGreed": 5,
+      "binanceTopLongPct": 64.78,
+      "binanceGlobalLongPct": 71.94,
+      "topVsGlobalGap": -7.16
+    }
   }
 ]

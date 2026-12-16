@@ -965,5 +965,44 @@
     },
     "eurMaxMovePct": 0.009310120100548271,
     "reportSentAt": 1797343203641
+  },
+  {
+    "key": "2026-12-16T08:30",
+    "label": "Retail Sales (Nov)",
+    "timeMs": 1797427800000,
+    "eur": {
+      "base": 1.0718,
+      "s5": 1.0718,
+      "m1": 1.0716,
+      "m2": 1.0715,
+      "m5": 1.072,
+      "m10": 1.0714,
+      "m15": 1.0717,
+      "m30": 1.0716
+    },
+    "btc": {
+      "base": 43930.94,
+      "s5": 43933.76,
+      "m1": 43881.28,
+      "m2": 43909.08,
+      "m5": 43872.57,
+      "m10": 43842.32,
+      "m15": 43815.57,
+      "m30": 43798.37
+    },
+    "signal": {
+      "none": true
+    },
+    "trade": null,
+    "realReady": {
+      "ok": false,
+      "balance": 0,
+      "minBalance": 7,
+      "notional": 0,
+      "leverage": 50,
+      "note": "saldo real $0.00 -> posisi $0.00 (lev 50x), di bawah minimum $15 -- perlu setoran dulu (saldo minimal ~$7)"
+    },
+    "eurMaxMovePct": -0.018660197798094604,
+    "reportSentAt": 1797429603686
   }
 ]

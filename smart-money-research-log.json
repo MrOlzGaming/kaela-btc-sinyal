@@ -65293,5 +65293,14 @@
     "gap": 11.430000000000007,
     "type": "normal",
     "btcPrice": 43656
+  },
+  {
+    "timestamp": "2026-12-16T20:01:01.789Z",
+    "countLongPct": 78.63,
+    "dollarLongPct": 66.77,
+    "globalLongPct": 76.62,
+    "gap": 11.86,
+    "type": "normal",
+    "btcPrice": 43789.9
   }
 ]

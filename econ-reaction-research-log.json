@@ -2208,5 +2208,57 @@
       "binanceGlobalLongPct": 71.94,
       "topVsGlobalGap": -7.16
     }
+  },
+  {
+    "recordedAt": "2026-12-16T13:35:02.658Z",
+    "key": "2026-12-16T08:30:00-05:00__Core Retail Sales m/m",
+    "title": "Core Retail Sales m/m",
+    "timeMs": 1797427800000,
+    "actual": null,
+    "forecast": "-0.1%",
+    "previous": "0.6%",
+    "conclusionLabel": "❓ DATA ACTUAL BELUM ADA",
+    "expectedDirection": null,
+    "dxyChangePct": 0.0235,
+    "btcBefore": 43826.9,
+    "btcAfter": 43810.9,
+    "btcReactionPct": -0.0365,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": 0.0000468604710696,
+      "openInterest": 31575.47500000013,
+      "longAccountPct": 72.3,
+      "shortAccountPct": 27.7,
+      "fearGreed": 6,
+      "binanceTopLongPct": 67.35,
+      "binanceGlobalLongPct": 74.01,
+      "topVsGlobalGap": -6.66
+    }
+  },
+  {
+    "recordedAt": "2026-12-16T13:35:02.744Z",
+    "key": "2026-12-16T08:30:00-05:00__Retail Sales m/m",
+    "title": "Retail Sales m/m",
+    "timeMs": 1797427800000,
+    "actual": "0",
+    "forecast": "0.0%",
+    "previous": "0.2%",
+    "conclusionLabel": "NETRAL ↔️",
+    "expectedDirection": null,
+    "dxyChangePct": 0.0235,
+    "btcBefore": 43826.9,
+    "btcAfter": 43810.9,
+    "btcReactionPct": -0.0365,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": 0.0000468604710696,
+      "openInterest": 31575.47500000013,
+      "longAccountPct": 72.3,
+      "shortAccountPct": 27.7,
+      "fearGreed": 6,
+      "binanceTopLongPct": 67.35,
+      "binanceGlobalLongPct": 74.01,
+      "topVsGlobalGap": -6.66
+    }
   }
 ]

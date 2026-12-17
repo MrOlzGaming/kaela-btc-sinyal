@@ -5943,5 +5943,15 @@
     "type": "anomaly",
     "date": "2026-12-17T22:45:57.595Z",
     "content": "🟪 🔍 KAELA ANOMALY SCANNER\n\nDitemukan 2 indikator lagi gak biasa dibanding histori kita sendiri:\n\n🌊 DVOL (Volatilitas BTC): 67.08 -- JAUH DI ATAS kebiasaan historis kita (median 39.21, z-score 7.5)\n💵 M2 Money Supply (YoY): 6.47 -- JAUH DI ATAS kebiasaan historis kita (median 6.07, z-score 13.9)\n\n⚠️ Ini deteksi STATISTIK murni (z-score vs histori kita), BUKAN backtest sinyal Sniper/Musiman -- level keyakinannya beda, murni radar \"ada yang aneh, cek lebih lanjut\".\n\n🔗 https://kaela-btc-sinyal.netlify.app/analis.html\n\n🟪 📖 PENJELASAN\n\n🌊 DVOL (Volatilitas BTC)\nDVOL (nama resmi indeks volatilitas BTC dari bursa Deribit) itu kayak \"ukuran rasa was-was\" pasar options buat BTC (mirip VIX di saham). Lagi TINGGI dari biasanya -- banyak trader gede bayar mahal buat proteksi diri, karena ngerasa harga BTC bakal gerak KENCANG (bisa naik ATAU turun, gak nentuin arah). Biasanya muncul pas ada ketidakpastian besar.\n\n💵 M2 Money Supply (YoY)\n\"M2\" itu istilah resmi buat salah satu cara ngitung TOTAL duit yang beredar di ekonomi Amerika (uang tunai + tabungan + deposito dst). \"YoY\" (Year-over-Year) artinya dibandingin sama setahun lalu. Lagi tumbuh LEBIH CEPAT dari biasanya -- makin banyak duit \"ngider\" di sistem keuangan, sebagian sering nyari tempat parkir di aset kayak saham/BTC (bisa dorong harga naik)."
+  },
+  {
+    "type": "report-daily",
+    "date": "2026-12-17T23:16:02.155Z",
+    "content": "🟪 📊 Bloomberg Mini — Update BTC — 2026-12-18\nHarga sekarang: $45,448.16 (📈 +2.6% dari kemarin)\n⏳ Halving berikutnya: 483 hari lagi (~2028-04-13)\n⛓️ MVRV: 0.92 (Undervalued / capitulation)\n⛓️ Puell Multiple: 0.63 (Normal)\n⛏️ Biaya produksi BTC (perkiraan): ~$51rb listrik / ~$71rb all-in -- harga 0,90x biaya listrik, di bawah biaya LISTRIK -- penambang rata2 rugi tiap BTC (zona stres ekstrem, kayak pas halving 2020)\n   (kisaran listrik $34rb-$88rb tergantung mesin & tarif; hashrate 956 EH/s, ~454 BTC/hari)\n\n💵 DXY: 106.0 (STABIL)\n🏦 Fed Funds Rate: 4.14% -- DINAIKKAN (26 bps / 90 hari)\n📊 Yield Curve 10Y-2Y: 0.18 (normal)\n🛢️ Minyak WTI: $77.7/barel (TURUN TAJAM)\n🧭 Regime: sinyal makro campuran, gak ada arah dominan yang jelas sekarang.\n\n🔗 https://kaela-btc-sinyal.netlify.app"
+  },
+  {
+    "type": "report-daily-gold",
+    "date": "2026-12-17T23:16:02.155Z",
+    "content": "🟪 📊 Bloomberg Mini — 🟡 Update XAU/Emas — 2026-12-18\nHarga sekarang: $3,675.95/oz (≈Rp67.609.529) atau $118.18/gram (≈Rp2.173.697) (📉 -0.1% dari kemarin)\n💵 DXY: 106.0 (STABIL)\n🏦 Fed Funds Rate: 4.14% -- DINAIKKAN (26 bps / 90 hari)\n📉 Real Yield 10Y: 2.81% (NAIK)\n📊 Yield Curve 10Y-2Y: 0.18 (normal)\n🛢️ Minyak WTI: $77.7/barel (TURUN TAJAM)\n🧭 Regime: sinyal makro campuran, gak ada arah dominan yang jelas sekarang.\n\n🔗 https://kaela-btc-sinyal.netlify.app"
   }
 ]

@@ -2260,5 +2260,31 @@
       "binanceGlobalLongPct": 74.01,
       "topVsGlobalGap": -6.66
     }
+  },
+  {
+    "recordedAt": "2026-12-17T13:35:03.488Z",
+    "key": "2026-12-17T08:30:00-05:00__Philly Fed Manufacturing Index",
+    "title": "Philly Fed Manufacturing Index",
+    "timeMs": 1797514200000,
+    "actual": null,
+    "forecast": "12.3",
+    "previous": "6.3",
+    "conclusionLabel": "NETRAL ↔️",
+    "expectedDirection": null,
+    "dxyChangePct": -0.0198,
+    "btcBefore": 45422.2,
+    "btcAfter": 45423.1,
+    "btcReactionPct": 0.002,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": 0.0000847535575262,
+      "openInterest": 31998.4966000001,
+      "longAccountPct": 67.95,
+      "shortAccountPct": 32.05,
+      "fearGreed": 8,
+      "binanceTopLongPct": 65.62,
+      "binanceGlobalLongPct": 69.27,
+      "topVsGlobalGap": -3.65
+    }
   }
 ]

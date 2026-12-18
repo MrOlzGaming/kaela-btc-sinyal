@@ -2286,5 +2286,57 @@
       "binanceGlobalLongPct": 69.27,
       "topVsGlobalGap": -3.65
     }
+  },
+  {
+    "recordedAt": "2026-12-18T15:05:03.678Z",
+    "key": "2026-12-18T10:00:00-05:00__Revised UoM Consumer Sentiment",
+    "title": "Revised UoM Consumer Sentiment",
+    "timeMs": 1797606000000,
+    "actual": null,
+    "forecast": "55.8",
+    "previous": "55.7",
+    "conclusionLabel": "❓ DATA ACTUAL BELUM ADA",
+    "expectedDirection": null,
+    "dxyChangePct": -0.0376,
+    "btcBefore": 44711.7,
+    "btcAfter": 44690.6,
+    "btcReactionPct": -0.0472,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": 0.0000640366656523,
+      "openInterest": 31265.119200000103,
+      "longAccountPct": 72.75,
+      "shortAccountPct": 27.25,
+      "fearGreed": 10,
+      "binanceTopLongPct": 68.5,
+      "binanceGlobalLongPct": 73.75,
+      "topVsGlobalGap": -5.25
+    }
+  },
+  {
+    "recordedAt": "2026-12-18T15:05:03.967Z",
+    "key": "2026-12-18T10:00:00-05:00__Revised UoM Inflation Expectations",
+    "title": "Revised UoM Inflation Expectations",
+    "timeMs": 1797606000000,
+    "actual": null,
+    "forecast": "-",
+    "previous": "3.5%",
+    "conclusionLabel": "❓ DATA ACTUAL BELUM ADA",
+    "expectedDirection": null,
+    "dxyChangePct": -0.0376,
+    "btcBefore": 44711.7,
+    "btcAfter": 44680.4,
+    "btcReactionPct": -0.07,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": 0.0000640366656523,
+      "openInterest": 31265.119200000103,
+      "longAccountPct": 72.75,
+      "shortAccountPct": 27.25,
+      "fearGreed": 10,
+      "binanceTopLongPct": 68.5,
+      "binanceGlobalLongPct": 73.75,
+      "topVsGlobalGap": -5.25
+    }
   }
 ]

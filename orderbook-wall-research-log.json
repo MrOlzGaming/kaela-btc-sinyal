@@ -3,42 +3,6 @@
     "timestamp": "2026-10-08T23:47:45.791Z",
     "midPrice": 81694.55,
     "side": "ASK",
-    "price": 81711.9,
-    "qty": 6.132,
-    "notionalUsd": 501057.3707999999,
-    "distPct": 0.021237646819758805
-  },
-  {
-    "timestamp": "2026-10-08T23:47:45.791Z",
-    "midPrice": 81694.55,
-    "side": "ASK",
-    "price": 81713.5,
-    "qty": 6.868,
-    "notionalUsd": 561208.318,
-    "distPct": 0.023196161800263407
-  },
-  {
-    "timestamp": "2026-10-08T23:47:45.791Z",
-    "midPrice": 81694.55,
-    "side": "ASK",
-    "price": 81720.1,
-    "qty": 7.307,
-    "notionalUsd": 597128.7707000001,
-    "distPct": 0.031275036094822614
-  },
-  {
-    "timestamp": "2026-10-08T23:47:45.791Z",
-    "midPrice": 81694.55,
-    "side": "ASK",
-    "price": 81722,
-    "qty": 6.672,
-    "notionalUsd": 545249.184,
-    "distPct": 0.03360077263415624
-  },
-  {
-    "timestamp": "2026-10-08T23:47:45.791Z",
-    "midPrice": 81694.55,
-    "side": "ASK",
     "price": 81724.4,
     "qty": 6.804,
     "notionalUsd": 556052.8176,
@@ -179998,5 +179962,41 @@
     "qty": 66.057,
     "notionalUsd": 3119211.54,
     "distPct": 0.04777800495578238
+  },
+  {
+    "timestamp": "2026-12-19T17:18:22.617Z",
+    "midPrice": 47023.55,
+    "side": "ASK",
+    "price": 47023.6,
+    "qty": 12.866,
+    "notionalUsd": 605005.6376,
+    "distPct": 0.00010632970074703935
+  },
+  {
+    "timestamp": "2026-12-19T17:18:22.617Z",
+    "midPrice": 47023.55,
+    "side": "ASK",
+    "price": 47023.7,
+    "qty": 23.884,
+    "notionalUsd": 1123114.0507999999,
+    "distPct": 0.0003189891022565911
+  },
+  {
+    "timestamp": "2026-12-19T17:18:22.617Z",
+    "midPrice": 47023.55,
+    "side": "ASK",
+    "price": 47024,
+    "qty": 15.306,
+    "notionalUsd": 719749.3439999999,
+    "distPct": 0.0009569673068007191
+  },
+  {
+    "timestamp": "2026-12-19T17:18:22.617Z",
+    "midPrice": 47023.55,
+    "side": "ASK",
+    "price": 47065.9,
+    "qty": 13.175,
+    "notionalUsd": 620093.2325,
+    "distPct": 0.09006125654060262
   }
 ]

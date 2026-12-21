@@ -6658,5 +6658,12 @@
     "side": "long",
     "price": 45698.2,
     "peakUsd": 1418452.2784
+  },
+  {
+    "timestamp": "2026-12-21T04:47:02.084Z",
+    "type": "exhaustion",
+    "side": "long",
+    "price": 45670.07,
+    "peakUsd": 594383.4163000002
   }
 ]

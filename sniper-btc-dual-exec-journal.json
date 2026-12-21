@@ -115,6 +115,42 @@
         "expired": true
       },
       "shadowClosed": true
+    },
+    "mxwu79egwd52": {
+      "signalId": "2026122101",
+      "direction": "buy",
+      "sl": 40628.70565,
+      "tp": 60509.68304999998,
+      "patternType": "wedge_falling",
+      "mode": "sniper",
+      "wibowoRoute": "demo",
+      "demo": {
+        "trailR": 3,
+        "currentSl": 40628.70565,
+        "peak": 45598.9,
+        "slNativeOk": true,
+        "entryPrice": 45598.9,
+        "qty": 0.1204,
+        "leverage": 8,
+        "marginUsd": 686.269421053125,
+        "nilaiPosisi": 5490.155368425,
+        "openedAt": "2026-12-21T05:31:16.881Z",
+        "partialDone": false,
+        "partialPnlUsd": 0,
+        "leg2": null,
+        "closedAt": null,
+        "exitPrice": null,
+        "pnlUsd": null
+      },
+      "real": null,
+      "realRetry": {
+        "since": 1797831077107,
+        "alerted": [
+          1
+        ],
+        "tries": 1,
+        "lastTry": 1797831077107
+      }
     }
   },
   "stats": {

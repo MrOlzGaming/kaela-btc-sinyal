@@ -101,7 +101,9 @@
     "day": "2026-10-11",
     "n": 2
   },
-  "alerts": {},
+  "alerts": {
+    "err:The operation was aborted due to timeout": 1797902922091
+  },
   "noBalLogAt": 1791667327729,
   "reserveCfg": 846,
   "bankReserve": 846,
@@ -109,7 +111,7 @@
   "reserveKey": "bank:null:846:2026-10-11T02:35:22.114Z",
   "custody": null,
   "webFunds": {
-    "at": 1797901323338,
+    "at": 1797909080596,
     "mode": "extra",
     "totalUsd": null,
     "extraUsd": 846,

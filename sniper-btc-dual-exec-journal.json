@@ -127,7 +127,7 @@
       "demo": {
         "trailR": 3,
         "currentSl": 40628.70565,
-        "peak": 47999.9,
+        "peak": 48319.9,
         "slNativeOk": true,
         "entryPrice": 45598.9,
         "qty": 0.1204,
@@ -150,7 +150,9 @@
           2
         ],
         "tries": 154,
-        "lastTry": 1797976810502
+        "lastTry": 1797976810502,
+        "expired": true,
+        "reason": "harga udah lari / kena SL"
       }
     }
   },

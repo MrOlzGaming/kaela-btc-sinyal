@@ -2338,5 +2338,31 @@
       "binanceGlobalLongPct": 73.75,
       "topVsGlobalGap": -5.25
     }
+  },
+  {
+    "recordedAt": "2026-12-22T15:05:03.200Z",
+    "key": "2026-12-22T10:00:00-05:00__CB Consumer Confidence",
+    "title": "CB Consumer Confidence",
+    "timeMs": 1797951600000,
+    "actual": "92.2",
+    "forecast": "101.6",
+    "previous": "103.3",
+    "conclusionLabel": "DOVISH 📈",
+    "expectedDirection": "menguat",
+    "dxyChangePct": 0.0028,
+    "btcBefore": 45281.7,
+    "btcAfter": 45374.7,
+    "btcReactionPct": 0.2054,
+    "divergence": false,
+    "positioningBefore": {
+      "fundingRate": 0.0000689909413226,
+      "openInterest": 31806.16060000015,
+      "longAccountPct": 71.18,
+      "shortAccountPct": 28.82,
+      "fearGreed": 12,
+      "binanceTopLongPct": 67.89,
+      "binanceGlobalLongPct": 70.8,
+      "topVsGlobalGap": -2.91
+    }
   }
 ]

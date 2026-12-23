@@ -3,42 +3,6 @@
     "timestamp": "2026-10-09T15:03:36.232Z",
     "midPrice": 82918.65,
     "side": "BID",
-    "price": 82886.8,
-    "qty": 13.225,
-    "notionalUsd": 1096177.93,
-    "distPct": -0.03841114152243346
-  },
-  {
-    "timestamp": "2026-10-09T15:03:36.232Z",
-    "midPrice": 82918.65,
-    "side": "BID",
-    "price": 82877.8,
-    "qty": 6.552,
-    "notionalUsd": 543015.3456,
-    "distPct": -0.049265153255620135
-  },
-  {
-    "timestamp": "2026-10-09T15:03:36.232Z",
-    "midPrice": 82918.65,
-    "side": "BID",
-    "price": 82877.2,
-    "qty": 7.633,
-    "notionalUsd": 632601.6675999999,
-    "distPct": -0.04998875403783961
-  },
-  {
-    "timestamp": "2026-10-09T15:03:36.232Z",
-    "midPrice": 82918.65,
-    "side": "BID",
-    "price": 82874.6,
-    "qty": 16.321,
-    "notionalUsd": 1352596.3466000003,
-    "distPct": -0.05312435742741634
-  },
-  {
-    "timestamp": "2026-10-09T15:03:36.232Z",
-    "midPrice": 82918.65,
-    "side": "BID",
     "price": 82864.3,
     "qty": 8.647,
     "notionalUsd": 716527.6021,
@@ -179998,5 +179962,41 @@
     "qty": 14.18,
     "notionalUsd": 663961.484,
     "distPct": 0.12648442787449227
+  },
+  {
+    "timestamp": "2026-12-23T15:18:50.729Z",
+    "midPrice": 46247.95,
+    "side": "BID",
+    "price": 46240,
+    "qty": 16.145,
+    "notionalUsd": 746544.7999999999,
+    "distPct": -0.017189951122151555
+  },
+  {
+    "timestamp": "2026-12-23T15:18:50.729Z",
+    "midPrice": 46247.95,
+    "side": "BID",
+    "price": 46230,
+    "qty": 17.301,
+    "notionalUsd": 799825.23,
+    "distPct": -0.03881253115002306
+  },
+  {
+    "timestamp": "2026-12-23T15:18:50.729Z",
+    "midPrice": 46247.95,
+    "side": "BID",
+    "price": 46200,
+    "qty": 49.363,
+    "notionalUsd": 2280570.6,
+    "distPct": -0.10368027123363757
+  },
+  {
+    "timestamp": "2026-12-23T15:18:50.729Z",
+    "midPrice": 46247.95,
+    "side": "ASK",
+    "price": 46280,
+    "qty": 13.073,
+    "notionalUsd": 605018.4400000001,
+    "distPct": 0.06930036898933446
   }
 ]

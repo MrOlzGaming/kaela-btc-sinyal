@@ -2364,5 +2364,83 @@
       "binanceGlobalLongPct": 70.8,
       "topVsGlobalGap": -2.91
     }
+  },
+  {
+    "recordedAt": "2026-12-23T13:35:02.799Z",
+    "key": "2026-12-23T08:30:00-05:00__Core PCE Price Index m/m",
+    "title": "Core PCE Price Index m/m",
+    "timeMs": 1798032600000,
+    "actual": "0.2",
+    "forecast": "0.2%",
+    "previous": "0.3%",
+    "conclusionLabel": "NETRAL ↔️",
+    "expectedDirection": null,
+    "dxyChangePct": 0.016,
+    "btcBefore": 47188.7,
+    "btcAfter": 46898.8,
+    "btcReactionPct": -0.6143,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": 0.0001,
+      "openInterest": 32284.991500000142,
+      "longAccountPct": 68.94,
+      "shortAccountPct": 31.06,
+      "fearGreed": 10,
+      "binanceTopLongPct": 69.47,
+      "binanceGlobalLongPct": 67.32,
+      "topVsGlobalGap": 2.15
+    }
+  },
+  {
+    "recordedAt": "2026-12-23T13:35:02.888Z",
+    "key": "2026-12-23T08:30:00-05:00__Final GDP q/q",
+    "title": "Final GDP q/q",
+    "timeMs": 1798032600000,
+    "actual": "2",
+    "forecast": "4.3%",
+    "previous": "4.3%",
+    "conclusionLabel": "CAMPURAN ↔️",
+    "expectedDirection": "campuran",
+    "dxyChangePct": 0.016,
+    "btcBefore": 47188.7,
+    "btcAfter": 46898.8,
+    "btcReactionPct": -0.6143,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": 0.0001,
+      "openInterest": 32284.991500000142,
+      "longAccountPct": 68.94,
+      "shortAccountPct": 31.06,
+      "fearGreed": 10,
+      "binanceTopLongPct": 69.47,
+      "binanceGlobalLongPct": 67.32,
+      "topVsGlobalGap": 2.15
+    }
+  },
+  {
+    "recordedAt": "2026-12-23T13:35:02.971Z",
+    "key": "2026-12-23T08:30:00-05:00__Final GDP Price Index q/q",
+    "title": "Final GDP Price Index q/q",
+    "timeMs": 1798032600000,
+    "actual": "2",
+    "forecast": "1.9%",
+    "previous": "1.9%",
+    "conclusionLabel": "CAMPURAN ↔️",
+    "expectedDirection": "campuran",
+    "dxyChangePct": 0.016,
+    "btcBefore": 47188.7,
+    "btcAfter": 46874.6,
+    "btcReactionPct": -0.6656,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": 0.0001,
+      "openInterest": 32284.991500000142,
+      "longAccountPct": 68.94,
+      "shortAccountPct": 31.06,
+      "fearGreed": 10,
+      "binanceTopLongPct": 69.47,
+      "binanceGlobalLongPct": 67.32,
+      "topVsGlobalGap": 2.15
+    }
   }
 ]

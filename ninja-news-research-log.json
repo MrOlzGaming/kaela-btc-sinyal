@@ -1045,5 +1045,44 @@
     },
     "eurMaxMovePct": 0,
     "reportSentAt": 1797516004504
+  },
+  {
+    "key": "2026-12-23T08:30",
+    "label": "GDP Q3 Third + PCE (Nov)",
+    "timeMs": 1798032600000,
+    "eur": {
+      "base": 1.0687,
+      "s5": 1.0688,
+      "m1": 1.0688,
+      "m2": 1.0688,
+      "m5": 1.0687,
+      "m10": 1.0686,
+      "m15": 1.0686,
+      "m30": 1.068
+    },
+    "btc": {
+      "base": 47310.75,
+      "s5": 47298.71,
+      "m1": 47262.45,
+      "m2": 47151.94,
+      "m5": 46972.79,
+      "m10": 47000.73,
+      "m15": 46894.05,
+      "m30": 46888.45
+    },
+    "signal": {
+      "none": true
+    },
+    "trade": null,
+    "realReady": {
+      "ok": false,
+      "balance": 0,
+      "minBalance": 7,
+      "notional": 0,
+      "leverage": 50,
+      "note": "saldo real $0.00 -> posisi $0.00 (lev 50x), di bawah minimum $15 -- perlu setoran dulu (saldo minimal ~$7)"
+    },
+    "eurMaxMovePct": 0.0093571629082052,
+    "reportSentAt": 1798034405650
   }
 ]

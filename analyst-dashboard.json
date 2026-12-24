@@ -1,34 +1,34 @@
 {
   "btc": {
-    "price": 47105.74,
+    "price": 49178.49,
     "conviction": {
-      "score": 1,
-      "verdict": "⚪ NETRAL / Campuran",
+      "score": 3,
+      "verdict": "🟢 Condong Bullish",
       "factors": [
         {
           "label": "RSI Teknikal",
           "v": 0,
-          "reason": "RSI 52 netral"
+          "reason": "RSI 40 netral"
         },
         {
           "label": "MVRV (on-chain)",
           "v": 1,
-          "reason": "0.87 -- Undervalued / capitulation"
+          "reason": "0.90 -- Undervalued / capitulation"
         },
         {
           "label": "NUPL (on-chain)",
           "v": 1,
-          "reason": "-0.14 -- Capitulation"
+          "reason": "-0.11 -- Capitulation"
         },
         {
           "label": "Fear & Greed",
           "v": 1,
-          "reason": "10/100 -- Extreme Fear (kontrarian)"
+          "reason": "13/100 -- Extreme Fear (kontrarian)"
         },
         {
           "label": "Stablecoin Supply",
-          "v": -1,
-          "reason": "-1.28% (7 hari) -- dana keluar/redeem"
+          "v": 0,
+          "reason": "-0.85% (7 hari) -- stabil"
         },
         {
           "label": "M2 Money Supply (YoY)",
@@ -47,8 +47,8 @@
         },
         {
           "label": "ETF Flow (institusi)",
-          "v": -1,
-          "reason": "1/7 hari inflow, net 7hari $-1196jt -- distribusi institusi konsisten"
+          "v": 0,
+          "reason": "2/7 hari inflow, net 7hari $-884jt -- campuran"
         }
       ],
       "totalFactors": 9
@@ -59,26 +59,26 @@
       "winRatePct": 0
     },
     "regime": {
-      "corr30": 0.4522639396374974,
-      "corr90": 0.5090412472444229,
+      "corr30": 0.44670636296617977,
+      "corr90": 0.4994898931418296,
       "label30": "moderat positif",
       "label90": "moderat positif",
       "sampleDays": 82,
-      "latestDate": "2026-12-22"
+      "latestDate": "2026-12-23"
     },
     "advancedMacro": {
       "dvol": {
-        "value": 63.95,
-        "changePct": -13.55771830224385
+        "value": 63.18,
+        "changePct": -7.251908396946572
       },
       "stablecoin": {
-        "current": 238193381124.4681,
-        "weekAgo": 241291085281.7617,
-        "changePct": -1.283803814664894
+        "current": 238716631122.4919,
+        "weekAgo": 240771125666.98706,
+        "changePct": -0.8532977277918032
       },
       "yieldCurve": {
-        "value": 0.17,
-        "date": "2026-12-23",
+        "value": 0.19,
+        "date": "2026-12-24",
         "inverted": false
       },
       "m2": {
@@ -92,15 +92,15 @@
         "changeBps": 25.99999999999998
       },
       "creditSpread": {
-        "value": 3.58,
-        "date": "2026-12-22",
-        "changeBps": -17.99999999999997
+        "value": 3.55,
+        "date": "2026-12-23",
+        "changeBps": -8.000000000000007
       },
       "etfFlow": {
-        "date": "2026-12-22",
-        "latestNetFlowUsd": -77383930.03999999,
-        "sum7dUsd": -1196430984.81,
-        "positiveDays7d": 1,
+        "date": "2026-12-23",
+        "latestNetFlowUsd": 19824230.629999995,
+        "sum7dUsd": -883508700.42,
+        "positiveDays7d": 2,
         "totalDays7d": 7
       },
       "oil": {
@@ -115,15 +115,15 @@
     }
   },
   "xau": {
-    "price": 3607.64,
+    "price": 3612.99,
     "conviction": {
-      "score": -1,
-      "verdict": "🔴 Condong Bearish",
+      "score": 0,
+      "verdict": "⚪ NETRAL / Campuran",
       "factors": [
         {
           "label": "RSI Teknikal",
-          "v": 0,
-          "reason": "RSI 38 netral"
+          "v": 1,
+          "reason": "RSI 30 oversold -- rawan technical bounce"
         },
         {
           "label": "DXY (Dolar)",
@@ -149,24 +149,24 @@
       "winRatePct": 63.76811594202898
     },
     "regime": {
-      "corr30": -0.32069018211837763,
-      "corr90": -0.35795801459810406,
-      "label30": "moderat negatif",
+      "corr30": -0.2735663304634377,
+      "corr90": -0.36085392436158403,
+      "label30": "lemah/gak konsisten",
       "label90": "moderat negatif",
-      "sampleDays": 82,
-      "latestDate": "2026-12-23"
+      "sampleDays": 83,
+      "latestDate": "2026-12-24"
     },
     "macro": {
       "dxy": {
         "latest": {
-          "date": "2026-12-23",
-          "value": 106.352
+          "date": "2026-12-24",
+          "value": 106.064
         },
         "prev": {
           "date": null,
-          "value": 106.29
+          "value": 106.16
         },
-        "changePct": 0.0583309812776344,
+        "changePct": -0.09042954031650682,
         "trend": {
           "arah": "STABIL",
           "efekEmas": "netral"
@@ -190,10 +190,10 @@
     },
     "cot": null,
     "yieldCurve": {
-      "value": 0.17,
-      "date": "2026-12-23",
+      "value": 0.19,
+      "date": "2026-12-24",
       "inverted": false
     }
   },
-  "updatedAt": "2026-12-23T23:15:56.753Z"
+  "updatedAt": "2026-12-24T23:15:51.102Z"
 }

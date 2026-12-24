@@ -139,9 +139,5 @@
   "reserveKey": "auto:undefined:undefined:config",
   "custody": null,
   "exchange": "bingx",
-  "apiFail": {
-    "n": 1,
-    "since": 1798084085160,
-    "last": "fetch failed"
-  }
+  "apiFail": null
 }

@@ -111,7 +111,7 @@
   "reserveKey": "bank:null:846:2026-10-11T02:35:22.114Z",
   "custody": null,
   "webFunds": {
-    "at": 1798098123358,
+    "at": 1798099383783,
     "mode": "extra",
     "totalUsd": null,
     "extraUsd": 846,
@@ -128,9 +128,5 @@
       2
     ]
   },
-  "apiFail": {
-    "n": 1,
-    "since": 1798098485077,
-    "last": "fetch failed"
-  }
+  "apiFail": null
 }

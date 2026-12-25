@@ -23,7 +23,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { fetchLatestBlockHeight, fetchBlockHashAtHeight, fetchBlock, findLargeTransactions } = require('./whaleFetch');
+const { fetchLatestBlockHeight, fetchBlockAtHeight, findLargeTransactions } = require('./whaleFetch');
 const { formatWhaleDailyDigest } = require('./whaleLog');
 const { addOrReplaceDaily, hasEntryToday } = require('./archive');
 const { fetchWithRetry } = require('./httpRetry');
@@ -57,6 +57,12 @@ const WHALE_THRESHOLD_BTC = 300;
 // banyak siklus -- SEKARANG beneran nyicil TIAP SIKLUS, bukan cuma 1x/hari, lihat fix bug di atas).
 const MAX_BLOCKS_PER_RUN = 8;
 const LAG_ALARM_BLOCKS = 72; // ~12 jam (blok ~10 mnt) -- kejar 8 blok/15 mnt jauh lebih cepat dari chain, lag segini = ada yang macet
+// (25 Des 2026) Jangan mulai blok baru lewat batas ini, biar penutup run (bucket, rekap) sempat jalan sebelum
+// `timeout 120` eksekutor.
+const RUN_BUDGET_MS = 75000;
+// Ketinggalan lebih dari ~2 hari: lompat ke ~24 jam terakhir. Semua rekap/riset dicatat pakai tanggal HARI INI,
+// jadi ngejar blok berminggu-minggu lalu bakal ngotorin data hari ini.
+const SKIP_AHEAD_BLOCKS = 288;
 
 function loadState() {
   if (!fs.existsSync(STATE_PATH)) return { lastProcessedHeight: null };
@@ -92,6 +98,10 @@ async function main() {
     startHeight = Math.max(1, latestHeight - 144);
   } else {
     startHeight = state.lastProcessedHeight + 1;
+    if (latestHeight - startHeight + 1 > SKIP_AHEAD_BLOCKS) {
+      console.log(`[WhaleDailyDigest] Lompat: blok ${startHeight}-${latestHeight - 144} gak di-scan (terlalu lama), mulai dari ~24 jam terakhir.`);
+      startHeight = latestHeight - 143;
+    }
   }
 
   let newTx = [];
@@ -110,10 +120,12 @@ async function main() {
     }
 
     const poolCounts = {};
+    const startedAt = Date.now();
     for (let height = startHeight; height <= endHeight; height++) {
-      const hash = await fetchBlockHashAtHeight(height);
-      const block = await fetchBlock(hash);
-      newTx.push(...(await findLargeTransactions(block, WHALE_THRESHOLD_BTC)));
+      if (height > startHeight && Date.now() - startedAt > RUN_BUDGET_MS) break;
+      const block = await fetchBlockAtHeight(height);
+      const blockTx = await findLargeTransactions(block, WHALE_THRESHOLD_BTC);
+      newTx.push(...blockTx);
 
       const pool = detectMinerPool(block); // null = gak teridentifikasi (BUKAN "pool aneh")
       poolCounts[pool === null ? 'unidentified' : pool] = (poolCounts[pool === null ? 'unidentified' : pool] || 0) + 1;
@@ -122,6 +134,11 @@ async function main() {
       // zero API tambahan. Lihat minerWalletTracker.js buat gimana ini dipakai whaleFetch.js.
       if (pool) recordMinerPayout(pool, extractCoinbaseAddresses(block));
 
+      // Akumulasi harian disimpan BARENG tinggi blok -- kalau run kepotong, transaksi blok yang udah dilewati gak hilang.
+      if (!state.todayAccum || state.todayAccum.dateKey !== todayKey) {
+        state.todayAccum = { dateKey: todayKey, txList: [] };
+      }
+      state.todayAccum.txList.push(...blockTx.map((t) => ({ totalBtc: t.totalBtc, direction: t.direction, exchange: t.exchange })));
       state.lastProcessedHeight = height;
       saveState(state); // simpan per-blok, biar kalau run gagal di tengah gak ngulang dari awal
     }
@@ -132,14 +149,6 @@ async function main() {
     // (peta wallet baru mulai numpuk dari hari ini, gak ada histori masa lalu).
     const minerOutTx = newTx.filter((t) => t.minerPool && t.direction === 'TO_EXCHANGE');
     recordDailyMinerOutflow(todayKey, minerOutTx.reduce((s, t) => s + t.totalBtc, 0), minerOutTx.length);
-
-    // Akumulasi ke state -- BEDA dari versi lama, ini jalan TIAP RUN tanpa syarat status WA hari
-    // ini (itu bug-nya, lihat catatan atas). Reset akumulator kalau ganti hari kalender WITA.
-    if (!state.todayAccum || state.todayAccum.dateKey !== todayKey) {
-      state.todayAccum = { dateKey: todayKey, txList: [] };
-    }
-    state.todayAccum.txList.push(...newTx.map((t) => ({ totalBtc: t.totalBtc, direction: t.direction, exchange: t.exchange })));
-    saveState(state);
 
     // Bucket 4H -- riset resolusi Nyopet, jalan TIAP RUN yang ada blok diproses (walau newTx
     // kosong, biar bucket "sepi" juga tercatat sbg baseline, bukan cuma pas ada whale).

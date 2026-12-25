@@ -26,6 +26,13 @@ async function fetchBlock(hash) {
   return res.json();
 }
 
+// block-height udah balikin blok LENGKAP (~8 MB) -- gak perlu unduh ulang lewat rawblock.
+async function fetchBlockAtHeight(height) {
+  const res = await fetchWithRetry(`https://blockchain.info/block-height/${height}?format=json`);
+  const data = await res.json();
+  return data.blocks[0];
+}
+
 // totalBtc per transaksi = jumlah semua output (proxy standar buat "ukuran transaksi" --
 // bisa termasuk kembalian ke pengirim sendiri, jadi bukan berarti semua itu "terkirim" ke pihak lain,
 // tapi tetap fakta valid: sejumlah itu BTC "bergerak" dalam 1 transaksi di blockchain).
@@ -57,4 +64,4 @@ async function findLargeTransactions(block, thresholdBtc) {
   return results;
 }
 
-module.exports = { fetchLatestBlockHeight, fetchBlockHashAtHeight, fetchBlock, findLargeTransactions };
+module.exports = { fetchLatestBlockHeight, fetchBlockHashAtHeight, fetchBlock, fetchBlockAtHeight, findLargeTransactions };

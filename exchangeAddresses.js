@@ -45,20 +45,34 @@ function loadCache() {
   try { return JSON.parse(fs.readFileSync(CACHE_PATH, 'utf8')); } catch { return {}; }
 }
 function saveCache(cache) {
-  fs.writeFileSync(CACHE_PATH, JSON.stringify(cache, null, 2));
+  // tmp + rename: kalau proses dibunuh `timeout` pas lagi nulis, cache lama tetap utuh.
+  fs.writeFileSync(`${CACHE_PATH}.tmp`, JSON.stringify(cache, null, 2));
+  fs.renameSync(`${CACHE_PATH}.tmp`, CACHE_PATH);
 }
+
+// (25 Des 2026) Cache WAJIB disimpan sambil jalan: 1 tx bisa punya ratusan alamat (blok 971262: 301), lewat jatah
+// 120 dtk. Dulu baru disimpan di akhir tx -> kebunuh = hilang semua -> blok yang sama diulang terus sejak 13 Okt.
+const SAVE_EVERY = 10;
+// WalletExplorer lagi mati/nolak -> berhenti nanya di proses ini (dianggap gak dikenal), jangan bikin scan macet.
+const MAX_FAILS_IN_A_ROW = 3;
+let failsInARow = 0;
+let unsaved = 0;
 
 // null di cache = "udah pernah dicek, gak ketemu/gak dikenal" (BEDA dari undefined = "belum
 // pernah dicek sama sekali") -- dua-duanya valid buat skip API call lagi.
 async function lookupWalletId(address, cache) {
   if (Object.prototype.hasOwnProperty.call(cache, address)) return cache[address];
+  if (failsInARow >= MAX_FAILS_IN_A_ROW) return null;
   try {
     const res = await fetchWithRetry(`${API_BASE}/address-lookup?address=${address}&caller=${CALLER}`, {}, 2, 1000);
     const data = await res.json();
     const walletId = data.found ? data.wallet_id : null;
     cache[address] = walletId;
+    failsInARow = 0;
+    if (++unsaved >= SAVE_EVERY) { saveCache(cache); unsaved = 0; }
     return walletId;
   } catch (e) {
+    failsInARow += 1;
     console.log(`[ExchangeAddresses] Gagal lookup ${address} (dilewatin, dianggap gak dikenal):`, e.message.slice(0, 100));
     return null; // GAK disimpen ke cache -- kegagalan jaringan sementara, coba lagi run berikutnya
   }

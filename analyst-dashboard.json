@@ -1,6 +1,6 @@
 {
   "btc": {
-    "price": 49178.49,
+    "price": 50014.84,
     "conviction": {
       "score": 3,
       "verdict": "🟢 Condong Bullish",
@@ -8,27 +8,27 @@
         {
           "label": "RSI Teknikal",
           "v": 0,
-          "reason": "RSI 40 netral"
+          "reason": "RSI 57 netral"
         },
         {
           "label": "MVRV (on-chain)",
           "v": 1,
-          "reason": "0.90 -- Undervalued / capitulation"
+          "reason": "0.92 -- Undervalued / capitulation"
         },
         {
           "label": "NUPL (on-chain)",
           "v": 1,
-          "reason": "-0.11 -- Capitulation"
+          "reason": "-0.09 -- Capitulation"
         },
         {
           "label": "Fear & Greed",
           "v": 1,
-          "reason": "13/100 -- Extreme Fear (kontrarian)"
+          "reason": "15/100 -- Extreme Fear (kontrarian)"
         },
         {
           "label": "Stablecoin Supply",
           "v": 0,
-          "reason": "-0.85% (7 hari) -- stabil"
+          "reason": "-0.91% (7 hari) -- stabil"
         },
         {
           "label": "M2 Money Supply (YoY)",
@@ -48,33 +48,33 @@
         {
           "label": "ETF Flow (institusi)",
           "v": 0,
-          "reason": "2/7 hari inflow, net 7hari $-884jt -- campuran"
+          "reason": "3/7 hari inflow, net 7hari $-351jt -- campuran"
         }
       ],
       "totalFactors": 9
     },
     "trackRecord": {
-      "total": 2,
-      "correct": 0,
-      "winRatePct": 0
+      "total": 3,
+      "correct": 1,
+      "winRatePct": 33.33333333333333
     },
     "regime": {
-      "corr30": 0.44670636296617977,
-      "corr90": 0.4994898931418296,
+      "corr30": 0.4412638478973951,
+      "corr90": 0.4984621231732196,
       "label30": "moderat positif",
       "label90": "moderat positif",
       "sampleDays": 82,
-      "latestDate": "2026-12-23"
+      "latestDate": "2026-12-24"
     },
     "advancedMacro": {
       "dvol": {
-        "value": 63.18,
-        "changePct": -7.251908396946572
+        "value": 59.21,
+        "changePct": -9.713327233912775
       },
       "stablecoin": {
-        "current": 238716631122.4919,
-        "weekAgo": 240771125666.98706,
-        "changePct": -0.8532977277918032
+        "current": 238606505955.73804,
+        "weekAgo": 240796930011.50903,
+        "changePct": -0.9096561387499017
       },
       "yieldCurve": {
         "value": 0.19,
@@ -97,10 +97,10 @@
         "changeBps": -8.000000000000007
       },
       "etfFlow": {
-        "date": "2026-12-23",
-        "latestNetFlowUsd": 19824230.629999995,
-        "sum7dUsd": -883508700.42,
-        "positiveDays7d": 2,
+        "date": "2026-12-24",
+        "latestNetFlowUsd": 281710395.5,
+        "sum7dUsd": -350994097.22,
+        "positiveDays7d": 3,
         "totalDays7d": 7
       },
       "oil": {
@@ -115,15 +115,15 @@
     }
   },
   "xau": {
-    "price": 3612.99,
+    "price": 3615.21,
     "conviction": {
-      "score": 0,
-      "verdict": "⚪ NETRAL / Campuran",
+      "score": -1,
+      "verdict": "🔴 Condong Bearish",
       "factors": [
         {
           "label": "RSI Teknikal",
-          "v": 1,
-          "reason": "RSI 30 oversold -- rawan technical bounce"
+          "v": 0,
+          "reason": "RSI 45 netral"
         },
         {
           "label": "DXY (Dolar)",
@@ -144,16 +144,16 @@
       "totalFactors": 4
     },
     "trackRecord": {
-      "total": 69,
-      "correct": 44,
-      "winRatePct": 63.76811594202898
+      "total": 70,
+      "correct": 45,
+      "winRatePct": 64.28571428571429
     },
     "regime": {
-      "corr30": -0.2735663304634377,
-      "corr90": -0.36085392436158403,
+      "corr30": -0.2736875410805955,
+      "corr90": -0.34177682421055444,
       "label30": "lemah/gak konsisten",
       "label90": "moderat negatif",
-      "sampleDays": 83,
+      "sampleDays": 82,
       "latestDate": "2026-12-24"
     },
     "macro": {
@@ -195,5 +195,5 @@
       "inverted": false
     }
   },
-  "updatedAt": "2026-12-24T23:15:51.102Z"
+  "updatedAt": "2026-12-25T23:15:52.963Z"
 }

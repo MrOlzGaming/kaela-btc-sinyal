@@ -1,5 +1,5 @@
 {
-  "lastProcessedHeight": 981479,
+  "lastProcessedHeight": 981487,
   "lastDigest": {
     "dateKey": "2026-12-25",
     "totalBtc": 92375.99819651998,
@@ -897,6 +897,86 @@
       },
       {
         "totalBtc": 1129.31756824,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 2044.61309914,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 1129.32107706,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 37997.00042848,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 1129.32724036,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 469.68946372,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 538.16299517,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 37587.00042848,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 1596.13190648,
+        "direction": "TO_EXCHANGE",
+        "exchange": "Kraken"
+      },
+      {
+        "totalBtc": 887.99530549,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 392.24628462,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 1408.44859393,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 1129.33860194,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 1129.3447754,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 1500.43742753,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 1129.34774574,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 1129.35391912,
         "direction": null,
         "exchange": null
       }

@@ -318,5 +318,15 @@
     "fromExchangeBtc": 0,
     "netFlowBtc": 0,
     "btcPriceUsd": 49481.96
+  },
+  {
+    "dateKey": "2026-12-26",
+    "recordedAt": "2026-12-25T16:02:12.974Z",
+    "totalBtc": 14620.58174485,
+    "count": 15,
+    "toExchangeBtc": 0,
+    "fromExchangeBtc": 0,
+    "netFlowBtc": 0,
+    "btcPriceUsd": 49370.76
   }
 ]

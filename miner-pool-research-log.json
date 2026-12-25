@@ -433,5 +433,14 @@
       "ViaBTC": 6,
       "WhitePool": 1
     }
+  },
+  {
+    "dateKey": "2026-12-26",
+    "poolCounts": {
+      "Foundry USA": 4,
+      "ViaBTC": 1,
+      "F2Pool": 1,
+      "SpiderPool": 2
+    }
   }
 ]

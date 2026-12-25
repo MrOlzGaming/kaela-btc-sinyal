@@ -437,10 +437,12 @@
   {
     "dateKey": "2026-12-26",
     "poolCounts": {
-      "Foundry USA": 4,
+      "Foundry USA": 5,
       "ViaBTC": 1,
-      "F2Pool": 1,
-      "SpiderPool": 2
+      "F2Pool": 2,
+      "SpiderPool": 6,
+      "unidentified": 1,
+      "Luxor": 1
     }
   }
 ]

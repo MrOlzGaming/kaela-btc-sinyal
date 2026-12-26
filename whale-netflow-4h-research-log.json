@@ -1758,5 +1758,15 @@
     "netFlowBtc": 0,
     "btcPriceUsd": 49974.98,
     "updatedAt": "2026-12-25T23:46:06.418Z"
+  },
+  {
+    "bucketKey": "2026-12-26T08",
+    "totalBtc": 2258.4729777599996,
+    "count": 2,
+    "toExchangeBtc": 0,
+    "fromExchangeBtc": 0,
+    "netFlowBtc": 0,
+    "btcPriceUsd": 49785.33,
+    "updatedAt": "2026-12-26T00:16:21.762Z"
   }
 ]

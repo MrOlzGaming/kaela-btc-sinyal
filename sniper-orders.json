@@ -1,6 +1,6 @@
 {
   "balance": 0,
-  "balanceUpdatedAt": "2026-12-27T00:00:07.060Z",
+  "balanceUpdatedAt": "2026-12-27T00:15:08.874Z",
   "orders": [
     {
       "id": "mvrd5tiixovm",
@@ -187,6 +187,42 @@
         "real": null,
         "wibowoRoute": "demo"
       }
+    },
+    {
+      "id": "my53l4rbmnfm",
+      "signalId": "2026122701",
+      "status": "floating",
+      "asset": "btc",
+      "mode": "fvg",
+      "gapCreatedTime": 1798243199999,
+      "direction": "buy",
+      "strategyType": "breakout",
+      "triggerPrice": 49419.93,
+      "testLevel": null,
+      "confirmationNote": "Fair Value Gap terbentuk @ $48,146.68-$49,100 (candle harian BTCUSDT tutup balik di atas batas atas gap, tanda pantulan). SL di bawah batas bawah gap (nyawa 2.6%) -- kalau gap keisi penuh, thesis-nya gugur. Deteksi otomatis fvgDetector.js.",
+      "tpReasoning": "Exit: SL TRAILING 3x jarak invalidasi awal -- ngikut harga terbaik, cuma bisa naik, TANPA TP tetap (profit gak dibatesin).",
+      "entryPrice": 49419.93,
+      "tp": 53239.68,
+      "sl": 48146.68,
+      "originalSl": 48146.68,
+      "exposure": 1.5,
+      "leverage": 32,
+      "marginUsd": 46.875,
+      "notes": "Analisa otomatis Kaela (BTCUSDT, mode Fair Value Gap): eksekusi LIVE otomatis ke Binance Demo di siklus lokal berikutnya (~15 menit).",
+      "patternType": "fvg_bounce",
+      "partialTp": 53239.68,
+      "partialDone": false,
+      "remainingFraction": 1,
+      "trailSmaLen": 10,
+      "realizedPnlUsd": 0,
+      "smartMoneyGapAtEntry": 7.89,
+      "silentTest": false,
+      "createdAt": "2026-12-27T00:16:05.207Z",
+      "triggeredAt": "2026-12-27T00:16:05.207Z",
+      "closedAt": null,
+      "closeReason": null,
+      "pnlUsd": null,
+      "pnlPct": null
     }
   ]
 }

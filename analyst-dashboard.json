@@ -1,6 +1,6 @@
 {
   "btc": {
-    "price": 49298.76,
+    "price": 49176.49,
     "conviction": {
       "score": 3,
       "verdict": "🟢 Condong Bullish",
@@ -8,27 +8,27 @@
         {
           "label": "RSI Teknikal",
           "v": 0,
-          "reason": "RSI 59 netral"
+          "reason": "RSI 55 netral"
         },
         {
           "label": "MVRV (on-chain)",
           "v": 1,
-          "reason": "0.95 -- Undervalued / capitulation"
+          "reason": "0.93 -- Undervalued / capitulation"
         },
         {
           "label": "NUPL (on-chain)",
           "v": 1,
-          "reason": "-0.06 -- Capitulation"
+          "reason": "-0.07 -- Capitulation"
         },
         {
           "label": "Fear & Greed",
           "v": 1,
-          "reason": "15/100 -- Extreme Fear (kontrarian)"
+          "reason": "16/100 -- Extreme Fear (kontrarian)"
         },
         {
           "label": "Stablecoin Supply",
           "v": 0,
-          "reason": "-0.29% (7 hari) -- stabil"
+          "reason": "-0.28% (7 hari) -- stabil"
         },
         {
           "label": "M2 Money Supply (YoY)",
@@ -68,13 +68,13 @@
     },
     "advancedMacro": {
       "dvol": {
-        "value": 61.2,
-        "changePct": -8.547519426180513
+        "value": 62.83,
+        "changePct": -9.83065442020667
       },
       "stablecoin": {
-        "current": 238609550990.9223,
-        "weekAgo": 239292680008.5205,
-        "changePct": -0.2854784432076574
+        "current": 238637957167.03635,
+        "weekAgo": 239316321367.8432,
+        "changePct": -0.28345922957931846
       },
       "yieldCurve": {
         "value": 0.19,
@@ -115,10 +115,10 @@
     }
   },
   "xau": {
-    "price": 3616.67,
+    "price": 3605.42,
     "conviction": {
       "score": -1,
-      "verdict": "🔴 Condong Bearish",
+      "verdict": "⚪ NETRAL / Campuran",
       "factors": [
         {
           "label": "RSI Teknikal",
@@ -139,9 +139,14 @@
           "label": "Fed Funds Rate",
           "v": -1,
           "reason": "DINAIKKAN (hawkish) -- historis BEARISH buat aset risiko (BTC) & Emas -- likuiditas mengetat, biaya peluang pegang Emas naik"
+        },
+        {
+          "label": "COT Smart Money",
+          "v": 0,
+          "reason": "SANGAT net-long -- smart money kompak bullish, tapi historis makin ramai 1 arah makin rawan koreksi (crowded trade) -- posisi EKSTREM, ditandain caution (bisa dibaca 2 arah: yakin ATAU crowded/rawan unwind), gak divote"
         }
       ],
-      "totalFactors": 4
+      "totalFactors": 5
     },
     "trackRecord": {
       "total": 70,
@@ -149,24 +154,24 @@
       "winRatePct": 64.28571428571429
     },
     "regime": {
-      "corr30": -0.2736875410805955,
-      "corr90": -0.3441308704551275,
+      "corr30": -0.2622338502593701,
+      "corr90": -0.3441182654774574,
       "label30": "lemah/gak konsisten",
       "label90": "moderat negatif",
-      "sampleDays": 81,
-      "latestDate": "2026-12-24"
+      "sampleDays": 82,
+      "latestDate": "2026-12-27"
     },
     "macro": {
       "dxy": {
         "latest": {
-          "date": "2026-12-24",
-          "value": 106.124
+          "date": "2026-12-27",
+          "value": 106.155
         },
         "prev": {
           "date": null,
           "value": 106.16
         },
-        "changePct": -0.033911077618690055,
+        "changePct": -0.004709871891480268,
         "trend": {
           "arah": "STABIL",
           "efekEmas": "netral"
@@ -188,12 +193,18 @@
         }
       }
     },
-    "cot": null,
+    "cot": {
+      "date": "2026-12-21",
+      "net": 169813,
+      "netPctOi": 45.806516004078574,
+      "label": "SANGAT net-long -- smart money kompak bullish, tapi historis makin ramai 1 arah makin rawan koreksi (crowded trade)",
+      "weekChangeContracts": 1256
+    },
     "yieldCurve": {
       "value": 0.19,
       "date": "2026-12-24",
       "inverted": false
     }
   },
-  "updatedAt": "2026-12-26T23:15:47.790Z"
+  "updatedAt": "2026-12-27T23:15:51.112Z"
 }

@@ -1,6 +1,6 @@
 {
   "balance": 0,
-  "balanceUpdatedAt": "2026-12-27T00:15:08.874Z",
+  "balanceUpdatedAt": "2026-12-27T00:30:08.889Z",
   "orders": [
     {
       "id": "mvrd5tiixovm",
@@ -191,7 +191,7 @@
     {
       "id": "my53l4rbmnfm",
       "signalId": "2026122701",
-      "status": "floating",
+      "status": "cancelled",
       "asset": "btc",
       "mode": "fvg",
       "gapCreatedTime": 1798243199999,
@@ -219,10 +219,16 @@
       "silentTest": false,
       "createdAt": "2026-12-27T00:16:05.207Z",
       "triggeredAt": "2026-12-27T00:16:05.207Z",
-      "closedAt": null,
-      "closeReason": null,
+      "closedAt": "2026-12-27T00:30:09.566Z",
+      "closeReason": "LIVE_EXEC_FAILED",
       "pnlUsd": null,
-      "pnlPct": null
+      "pnlPct": null,
+      "liveExecutedAt": "2026-12-27T00:30:09.566Z",
+      "liveExecution": {
+        "ok": false,
+        "error": "Quantity kehitung 0 buat BTCUSDT (notional $0 kekecilan buat stepSize 0.001) -- order gak dikirim.",
+        "testnet": false
+      }
     }
   ]
 }

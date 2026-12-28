@@ -3,42 +3,6 @@
     "timestamp": "2026-10-11T10:31:53.170Z",
     "midPrice": 82947.05,
     "side": "BID",
-    "price": 82931.2,
-    "qty": 6.396,
-    "notionalUsd": 530427.9552,
-    "distPct": -0.019108575892700007
-  },
-  {
-    "timestamp": "2026-10-11T10:31:53.170Z",
-    "midPrice": 82947.05,
-    "side": "BID",
-    "price": 82929.4,
-    "qty": 6.657,
-    "notionalUsd": 552061.0157999999,
-    "distPct": -0.021278634984618176
-  },
-  {
-    "timestamp": "2026-10-11T10:31:53.170Z",
-    "midPrice": 82947.05,
-    "side": "BID",
-    "price": 82916.7,
-    "qty": 8.468,
-    "notionalUsd": 702138.6156,
-    "distPct": -0.036589607466457
-  },
-  {
-    "timestamp": "2026-10-11T10:31:53.170Z",
-    "midPrice": 82947.05,
-    "side": "BID",
-    "price": 82900,
-    "qty": 9.997,
-    "notionalUsd": 828751.3,
-    "distPct": -0.05672293348588396
-  },
-  {
-    "timestamp": "2026-10-11T10:31:53.170Z",
-    "midPrice": 82947.05,
-    "side": "BID",
     "price": 82896.3,
     "qty": 7.34,
     "notionalUsd": 608458.8420000001,
@@ -179998,5 +179962,41 @@
     "qty": 16.299,
     "notionalUsd": 792840.4064999999,
     "distPct": -0.07610842523349245
+  },
+  {
+    "timestamp": "2026-12-28T02:46:47.734Z",
+    "midPrice": 48465.55,
+    "side": "BID",
+    "price": 48453.7,
+    "qty": 29.354,
+    "notionalUsd": 1422309.9097999998,
+    "distPct": -0.024450357006174116
+  },
+  {
+    "timestamp": "2026-12-28T02:46:47.734Z",
+    "midPrice": 48465.55,
+    "side": "BID",
+    "price": 48450,
+    "qty": 13.505,
+    "notionalUsd": 654317.25,
+    "distPct": -0.03208464569163645
+  },
+  {
+    "timestamp": "2026-12-28T02:46:47.734Z",
+    "midPrice": 48465.55,
+    "side": "BID",
+    "price": 48428,
+    "qty": 35.026,
+    "notionalUsd": 1696239.1280000003,
+    "distPct": -0.07747771355117791
+  },
+  {
+    "timestamp": "2026-12-28T02:46:47.734Z",
+    "midPrice": 48465.55,
+    "side": "ASK",
+    "price": 48465.6,
+    "qty": 17.416,
+    "notionalUsd": 844076.8896,
+    "distPct": 0.00010316606330813211
   }
 ]

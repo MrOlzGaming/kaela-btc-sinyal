@@ -2442,5 +2442,31 @@
       "binanceGlobalLongPct": 67.32,
       "topVsGlobalGap": 2.15
     }
+  },
+  {
+    "recordedAt": "2026-12-28T14:35:03.143Z",
+    "key": "2026-12-28T09:30:00-05:00__President Trump Speaks",
+    "title": "President Trump Speaks",
+    "timeMs": 1798468200000,
+    "actual": null,
+    "forecast": "-",
+    "previous": "-",
+    "conclusionLabel": "NETRAL ↔️",
+    "expectedDirection": null,
+    "dxyChangePct": 0.0188,
+    "btcBefore": 48378.4,
+    "btcAfter": 48521.5,
+    "btcReactionPct": 0.2958,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": 0.0000091399481232,
+      "openInterest": 34429.97710000013,
+      "longAccountPct": 65.28,
+      "shortAccountPct": 34.72,
+      "fearGreed": 13,
+      "binanceTopLongPct": 64.98,
+      "binanceGlobalLongPct": 63.33,
+      "topVsGlobalGap": 1.65
+    }
   }
 ]

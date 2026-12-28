@@ -1,50 +1,5 @@
 [
   {
-    "timestamp": "2026-10-11T11:01:25.233Z",
-    "midPrice": 82967.25,
-    "side": "ASK",
-    "price": 83008.5,
-    "qty": 8.786,
-    "notionalUsd": 729312.681,
-    "distPct": 0.04971841298825741
-  },
-  {
-    "timestamp": "2026-10-11T11:17:05.878Z",
-    "midPrice": 82984.75,
-    "side": "BID",
-    "price": 82984.7,
-    "qty": 12.2,
-    "notionalUsd": 1012413.3399999999,
-    "distPct": -0.00006025203426281381
-  },
-  {
-    "timestamp": "2026-10-11T11:17:05.878Z",
-    "midPrice": 82984.75,
-    "side": "ASK",
-    "price": 83031.3,
-    "qty": 8.707,
-    "notionalUsd": 722953.5291,
-    "distPct": 0.05609464389541803
-  },
-  {
-    "timestamp": "2026-10-11T11:31:17.710Z",
-    "midPrice": 83026.85,
-    "side": "BID",
-    "price": 83026.8,
-    "qty": 11.407,
-    "notionalUsd": 947086.7076000001,
-    "distPct": -0.00006022148257209611
-  },
-  {
-    "timestamp": "2026-10-11T11:31:17.710Z",
-    "midPrice": 83026.85,
-    "side": "ASK",
-    "price": 83070,
-    "qty": 8.68,
-    "notionalUsd": 721047.6,
-    "distPct": 0.05197113945668682
-  },
-  {
     "timestamp": "2026-10-11T11:47:00.905Z",
     "midPrice": 83023.25,
     "side": "BID",
@@ -179998,5 +179953,50 @@
     "qty": 11.412,
     "notionalUsd": 551775.9060000001,
     "distPct": 0.11730272073979227
+  },
+  {
+    "timestamp": "2026-12-28T05:31:33.057Z",
+    "midPrice": 48288.05,
+    "side": "BID",
+    "price": 48250,
+    "qty": 56.757,
+    "notionalUsd": 2738525.25,
+    "distPct": -0.07879796347129964
+  },
+  {
+    "timestamp": "2026-12-28T05:31:33.057Z",
+    "midPrice": 48288.05,
+    "side": "BID",
+    "price": 48233.7,
+    "qty": 11.251,
+    "notionalUsd": 542677.3587,
+    "distPct": -0.11255372706084801
+  },
+  {
+    "timestamp": "2026-12-28T05:31:33.057Z",
+    "midPrice": 48288.05,
+    "side": "ASK",
+    "price": 48288.1,
+    "qty": 11.284,
+    "notionalUsd": 544882.9204000001,
+    "distPct": 0.00010354528707544501
+  },
+  {
+    "timestamp": "2026-12-28T05:31:33.057Z",
+    "midPrice": 48288.05,
+    "side": "ASK",
+    "price": 48299.4,
+    "qty": 11.183,
+    "notionalUsd": 540132.1902,
+    "distPct": 0.02350478016817524
+  },
+  {
+    "timestamp": "2026-12-28T05:31:33.057Z",
+    "midPrice": 48288.05,
+    "side": "ASK",
+    "price": 48313,
+    "qty": 11.188,
+    "notionalUsd": 540525.844,
+    "distPct": 0.05166909825515234
   }
 ]

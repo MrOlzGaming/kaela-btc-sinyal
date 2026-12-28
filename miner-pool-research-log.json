@@ -478,12 +478,13 @@
   {
     "dateKey": "2026-12-29",
     "poolCounts": {
-      "AntPool": 5,
+      "AntPool": 6,
       "Foundry USA": 8,
       "ViaBTC": 4,
       "Luxor": 1,
-      "unidentified": 4,
-      "F2Pool": 1
+      "unidentified": 5,
+      "F2Pool": 3,
+      "OCEAN": 1
     }
   }
 ]

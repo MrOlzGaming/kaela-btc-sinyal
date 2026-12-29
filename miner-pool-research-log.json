@@ -491,7 +491,9 @@
   {
     "dateKey": "2026-12-30",
     "poolCounts": {
-      "Luxor": 1
+      "Luxor": 1,
+      "OCEAN": 1,
+      "SpiderPool": 1
     }
   }
 ]

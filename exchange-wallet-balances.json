@@ -2,14 +2,6 @@
   {
     "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
     "label": "Binance Cold #1",
-    "timestamp": "2026-10-15T20:33:32.633Z",
-    "balanceBtc": 248597.5927421,
-    "nTx": 5588,
-    "deltaBtc": 0
-  },
-  {
-    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
-    "label": "Binance Cold #1",
     "timestamp": "2026-10-15T20:48:25.349Z",
     "balanceBtc": 248597.5927421,
     "nTx": 5588,
@@ -96,14 +88,6 @@
     "deltaBtc": 0
   },
   {
-    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
-    "label": "Binance Cold #2",
-    "timestamp": "2026-10-15T23:18:34.671Z",
-    "balanceBtc": 177341.50534516,
-    "nTx": 611,
-    "deltaBtc": 0
-  },
-  {
     "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
     "label": "Binance Cold #1",
     "timestamp": "2026-10-15T23:33:24.114Z",
@@ -165,14 +149,6 @@
     "timestamp": "2026-10-16T00:18:38.499Z",
     "balanceBtc": 177341.50534516,
     "nTx": 611,
-    "deltaBtc": 0
-  },
-  {
-    "address": "3LYJfcfHPXYJreMsASk2jkn69LWEYKzexb",
-    "label": "Binance Cold #3",
-    "timestamp": "2026-10-16T00:18:38.715Z",
-    "balanceBtc": 68200.00690011,
-    "nTx": 170,
     "deltaBtc": 0
   },
   {
@@ -119995,6 +119971,30 @@
     "address": "3LYJfcfHPXYJreMsASk2jkn69LWEYKzexb",
     "label": "Binance Cold #3",
     "timestamp": "2026-12-29T19:31:51.737Z",
+    "balanceBtc": 68200.00618554,
+    "nTx": 178,
+    "deltaBtc": 0
+  },
+  {
+    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+    "label": "Binance Cold #1",
+    "timestamp": "2026-12-29T20:16:35.194Z",
+    "balanceBtc": 0.03974393,
+    "nTx": 5616,
+    "deltaBtc": 0
+  },
+  {
+    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
+    "label": "Binance Cold #2",
+    "timestamp": "2026-12-29T20:16:35.380Z",
+    "balanceBtc": 0,
+    "nTx": 738,
+    "deltaBtc": 0
+  },
+  {
+    "address": "3LYJfcfHPXYJreMsASk2jkn69LWEYKzexb",
+    "label": "Binance Cold #3",
+    "timestamp": "2026-12-29T20:16:35.565Z",
     "balanceBtc": 68200.00618554,
     "nTx": 178,
     "deltaBtc": 0

@@ -6563,5 +6563,15 @@
     "type": "whale-daily",
     "date": "2026-12-29T16:01:15.417Z",
     "content": "🟨 🐋 REKAP WHALE HARIAN — 2026-12-30\n9 transaksi besar (>=1000 BTC) ke-konfirmasi dalam ~24 jam terakhir.\nTotal: 10.170,4 BTC berpindah (~$490,439,456 / ~Rp9.054.449.277.090)\nTerbesar: 3.541,79 BTC dalam 1 transaksi.\n\n⚪ Gak teridentifikasi: 9 transaksi (bukan berarti pasti wallet biasa -- ada exchange yang gak ke-cluster WalletExplorer, lihat metodologi).\n\n⚠️ Rekap on-chain 24 jam terakhir, BUKAN real-time -- konfirmasi blockchain bisa telat beberapa jam dari kejadian aslinya. Bukan ajakan aksi apapun.\n🔗 https://kaela-btc-sinyal.netlify.app"
+  },
+  {
+    "type": "report-daily",
+    "date": "2026-12-29T23:15:53.681Z",
+    "content": "🟪 📊 Bloomberg Mini — Update BTC — 2026-12-30\nHarga sekarang: $48,173.94 (📉 -2.2% dari kemarin)\n⏳ Halving berikutnya: 471 hari lagi (~2028-04-13)\n⛓️ MVRV: 0.97 (Undervalued / capitulation)\n⛓️ Puell Multiple: 0.59 (Normal)\n⛏️ Biaya produksi BTC (perkiraan): ~$49rb listrik / ~$68rb all-in -- harga 0,99x biaya listrik, di bawah biaya LISTRIK -- penambang rata2 rugi tiap BTC (zona stres ekstrem, kayak pas halving 2020)\n   (kisaran listrik $33rb-$85rb tergantung mesin & tarif; hashrate 920 EH/s, ~455 BTC/hari)\n\n💵 DXY: 106.8 (MENGUAT)\n🏦 Fed Funds Rate: 4.14% -- DINAIKKAN (26 bps / 90 hari)\n📊 Yield Curve 10Y-2Y: 0.22 (normal)\n🛢️ Minyak WTI: $86.6/barel (STABIL)\n🧭 Regime: The Fed HAWKISH + dolar menguat -- historis headwind BARENGAN buat BTC dan Emas.\n\n🔗 https://kaela-btc-sinyal.netlify.app"
+  },
+  {
+    "type": "report-daily-gold",
+    "date": "2026-12-29T23:15:53.681Z",
+    "content": "🟪 📊 Bloomberg Mini — 🟡 Update XAU/Emas — 2026-12-30\nHarga sekarang: $3,526.52/oz (≈Rp65.106.296) atau $113.38/gram (≈Rp2.093.216) (📉 -2.0% dari kemarin)\n💵 DXY: 106.8 (MENGUAT)\n🏦 Fed Funds Rate: 4.14% -- DINAIKKAN (26 bps / 90 hari)\n📉 Real Yield 10Y: 2.87% (STABIL)\n📊 Yield Curve 10Y-2Y: 0.22 (normal)\n🛢️ Minyak WTI: $86.6/barel (STABIL)\n🧭 Regime: The Fed HAWKISH + dolar menguat -- historis headwind BARENGAN buat BTC dan Emas.\n\n🔗 https://kaela-btc-sinyal.netlify.app"
   }
 ]

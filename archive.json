@@ -6618,5 +6618,15 @@
     "type": "anomaly",
     "date": "2026-12-30T22:45:52.842Z",
     "content": "🟪 🔍 KAELA ANOMALY SCANNER\n\nDitemukan 2 indikator lagi gak biasa dibanding histori kita sendiri:\n\n🐋 Total BTC Pindah Transaksi Raksasa (harian): 310531.34 -- JAUH DI ATAS kebiasaan historis kita (median 14620.58, z-score 18.4)\n🐋 Jumlah Transaksi Raksasa (harian): 277.00 -- JAUH DI ATAS kebiasaan historis kita (median 15.00, z-score 22.1)\n\n⚠️ Ini deteksi STATISTIK murni (z-score vs histori kita), BUKAN backtest sinyal Sniper/Musiman -- level keyakinannya beda, murni radar \"ada yang aneh, cek lebih lanjut\".\n\n🔗 https://kaela-btc-sinyal.netlify.app/analis.html\n\n🟪 📖 PENJELASAN\n\n🐋 Total BTC Pindah Transaksi Raksasa (harian)\nIni total BTC yang \"pindah tangan\" dalam transaksi RAKSASA (di atas 1000 BTC/transaksi) hari ini. Jumlahnya LEBIH BANYAK dari kebiasaan kita -- bisa berarti exchange/institusi besar lagi mindahin dana gede (rebalancing, pindah cold wallet, atau beneran whale beraksi). BUKAN otomatis berarti jual/beli -- banyak transaksi segede ini cuma pindah dari 1 dompet ke dompet LAIN milik orang yang SAMA.\n\n🐋 Jumlah Transaksi Raksasa (harian)\nIni ngitung BERAPA KALI ada transaksi raksasa (>=1000 BTC) hari ini. Lebih SERING dari biasanya -- banyak pihak besar gerak bareng dalam waktu singkat, kadang nemenin naiknya volatilitas harga."
+  },
+  {
+    "type": "report-daily",
+    "date": "2026-12-30T23:15:51.591Z",
+    "content": "🟪 📊 Bloomberg Mini — Update BTC — 2026-12-31\nHarga sekarang: $49,830.67 (📈 +1.6% dari kemarin)\n⏳ Halving berikutnya: 470 hari lagi (~2028-04-13)\n⛓️ MVRV: 0.95 (Undervalued / capitulation)\n⛓️ Puell Multiple: 0.53 (Normal)\n⛏️ Biaya produksi BTC (perkiraan): ~$50rb listrik / ~$70rb all-in -- harga 1,00x biaya listrik, ZONA DASAR historis (dasar bear 2018/2020/2022 di 1,05-1,24x) -- murah, tapi bukan jaminan langsung mantul\n   (kisaran listrik $34rb-$87rb tergantung mesin & tarif; hashrate 938 EH/s, ~452 BTC/hari)\n\n💵 DXY: 107.0 (MENGUAT)\n🏦 Fed Funds Rate: 4.14% -- DINAIKKAN (26 bps / 90 hari)\n📊 Yield Curve 10Y-2Y: 0.23 (normal)\n🛢️ Minyak WTI: $80.9/barel (STABIL)\n🧭 Regime: The Fed HAWKISH + dolar menguat -- historis headwind BARENGAN buat BTC dan Emas.\n\n🐋 Whale netflow (24 jam): 🔴 3106 BTC masuk exchange · 🟢 453 BTC keluar exchange\n\n🔗 https://kaela-btc-sinyal.netlify.app"
+  },
+  {
+    "type": "report-daily-gold",
+    "date": "2026-12-30T23:15:51.591Z",
+    "content": "🟪 📊 Bloomberg Mini — 🟡 Update XAU/Emas — 2026-12-31\nHarga sekarang: $3,512.87/oz (≈Rp64.884.507) atau $112.94/gram (≈Rp2.086.085) (📉 -2.0% dari kemarin)\n💵 DXY: 107.0 (MENGUAT)\n🏦 Fed Funds Rate: 4.14% -- DINAIKKAN (26 bps / 90 hari)\n📉 Real Yield 10Y: 2.89% (STABIL)\n📊 Yield Curve 10Y-2Y: 0.23 (normal)\n🛢️ Minyak WTI: $80.9/barel (STABIL)\n🧭 Regime: The Fed HAWKISH + dolar menguat -- historis headwind BARENGAN buat BTC dan Emas.\n\n🔗 https://kaela-btc-sinyal.netlify.app"
   }
 ]

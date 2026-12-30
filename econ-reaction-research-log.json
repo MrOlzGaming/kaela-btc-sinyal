@@ -2468,5 +2468,31 @@
       "binanceGlobalLongPct": 63.33,
       "topVsGlobalGap": 1.65
     }
+  },
+  {
+    "recordedAt": "2026-12-30T19:05:02.971Z",
+    "key": "2026-12-30T14:00:00-05:00__FOMC Meeting Minutes",
+    "title": "FOMC Meeting Minutes",
+    "timeMs": 1798657200000,
+    "actual": null,
+    "forecast": "-",
+    "previous": "-",
+    "conclusionLabel": "NETRAL ↔️",
+    "expectedDirection": null,
+    "dxyChangePct": -0.0047,
+    "btcBefore": 48259.8,
+    "btcAfter": 48228.1,
+    "btcReactionPct": -0.0657,
+    "divergence": null,
+    "positioningBefore": {
+      "fundingRate": 0.0000339774210117,
+      "openInterest": 32877.16760000012,
+      "longAccountPct": 65.28,
+      "shortAccountPct": 34.72,
+      "fearGreed": 10,
+      "binanceTopLongPct": 65.92,
+      "binanceGlobalLongPct": 65.7,
+      "topVsGlobalGap": 0.22
+    }
   }
 ]

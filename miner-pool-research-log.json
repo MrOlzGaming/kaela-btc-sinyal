@@ -504,7 +504,8 @@
   {
     "dateKey": "2026-12-31",
     "poolCounts": {
-      "unidentified": 1
+      "unidentified": 2,
+      "SpiderPool": 1
     }
   }
 ]

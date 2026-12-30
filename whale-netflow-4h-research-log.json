@@ -2031,12 +2031,12 @@
   },
   {
     "bucketKey": "2026-12-30T20",
-    "totalBtc": 56563.917470119995,
-    "count": 42,
-    "toExchangeBtc": 0,
+    "totalBtc": 58149.653898959994,
+    "count": 45,
+    "toExchangeBtc": 598.72443705,
     "fromExchangeBtc": 0,
-    "netFlowBtc": 0,
-    "btcPriceUsd": 49100.01,
-    "updatedAt": "2026-12-30T15:01:20.589Z"
+    "netFlowBtc": -598.72443705,
+    "btcPriceUsd": 48881.37,
+    "updatedAt": "2026-12-30T15:16:34.655Z"
   }
 ]

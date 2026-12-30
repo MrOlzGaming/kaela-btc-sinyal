@@ -6603,5 +6603,10 @@
     "type": "daily-checklist-report",
     "date": "2026-12-30T12:01:05.866Z",
     "content": "🧪 *Vector [QA Tester]* lapor ke Kaela, checklist otomatisasi harian 2026-12-30 udah dicek:\n\n✅ Berita Pagi\n✅ Berita Siang\n✅ Berita Sore\n✅ Anomaly Scanner\n✅ Bloomberg Mini (laporan pribadi Olan)\n✅ Bloomberg Mini (laporan grup WA)\n✅ Sniper Analisa Harian\n✅ Ucapan Ulang Tahun\n✅ Whale Daily Digest\n\nSemua tugas harian beres. 🎉\n\n🔍 Kesehatan Mandor (jalan beneran + gak spam):\n✅ Whale scan up-to-date (ketinggalan 5 blok, wajar).\n✅ Econ-calendar-live jalan (state terakhir 1 menit lalu).\n⏸️ Ninja MR paper 5M: dimatikan lewat config (sengaja).\n✅ Ninja MR eksekutor BingX 15M jalan (candle terakhir 1 menit lalu).\n✅ Regression test hari ini: 109 lolos, 0 gagal (7s, salinan bersih repo).\n⏳ Verifikasi endpoint BingX belum jalan (nunggu akun demo kosong / Ninja MR gak pegang posisi).\n✅ Gak ada dobel-kirim ke 7 tipe harian + 1 prefix dinamis (cek 7 hari terakhir).\n\n— Kaela"
+  },
+  {
+    "type": "whale-daily",
+    "date": "2026-12-30T16:01:02.696Z",
+    "content": "🟨 🐋 REKAP WHALE HARIAN — 2026-12-31\n277 transaksi besar (>=1000 BTC) ke-konfirmasi dalam ~24 jam terakhir.\nTotal: 310.531,34 BTC berpindah (~$15,174,297,258 / ~Rp280.277.038.108.661)\nTerbesar: 21.718,47 BTC dalam 1 transaksi.\n\n🔴 MASUK exchange: 3.106,39 BTC (4 transaksi) -- potensi tekanan JUAL (Kraken).\n🟢 KELUAR exchange: 453,2 BTC (1 transaksi) -- potensi akumulasi/BULL (Kraken).\n⚪ Gak teridentifikasi: 272 transaksi (bukan berarti pasti wallet biasa -- ada exchange yang gak ke-cluster WalletExplorer, lihat metodologi).\n\n⚠️ Rekap on-chain 24 jam terakhir, BUKAN real-time -- konfirmasi blockchain bisa telat beberapa jam dari kejadian aslinya. Bukan ajakan aksi apapun.\n🔗 https://kaela-btc-sinyal.netlify.app"
   }
 ]

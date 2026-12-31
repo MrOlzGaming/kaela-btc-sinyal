@@ -518,12 +518,13 @@
     "dateKey": "2027-01-01",
     "poolCounts": {
       "Luxor": 7,
-      "AntPool": 11,
+      "AntPool": 12,
       "SpiderPool": 6,
-      "unidentified": 7,
+      "unidentified": 8,
       "Foundry USA": 10,
       "F2Pool": 9,
-      "ViaBTC": 2
+      "ViaBTC": 2,
+      "OCEAN": 1
     }
   }
 ]

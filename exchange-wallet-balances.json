@@ -2,14 +2,6 @@
   {
     "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
     "label": "Binance Cold #1",
-    "timestamp": "2026-10-17T00:48:32.335Z",
-    "balanceBtc": 248597.59275302,
-    "nTx": 5590,
-    "deltaBtc": 0
-  },
-  {
-    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
-    "label": "Binance Cold #1",
     "timestamp": "2026-10-17T01:03:31.003Z",
     "balanceBtc": 248597.59275302,
     "nTx": 5590,
@@ -136,14 +128,6 @@
     "deltaBtc": 0.00020961000700481236
   },
   {
-    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
-    "label": "Binance Cold #2",
-    "timestamp": "2026-10-27T23:49:09.798Z",
-    "balanceBtc": 184981.27737216,
-    "nTx": 617,
-    "deltaBtc": 7639.772026999999
-  },
-  {
     "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
     "label": "Binance Cold #1",
     "timestamp": "2026-10-28T00:03:38.866Z",
@@ -173,14 +157,6 @@
     "timestamp": "2026-10-28T00:18:34.499Z",
     "balanceBtc": 184981.27737216,
     "nTx": 617,
-    "deltaBtc": 0
-  },
-  {
-    "address": "3LYJfcfHPXYJreMsASk2jkn69LWEYKzexb",
-    "label": "Binance Cold #3",
-    "timestamp": "2026-10-28T00:18:34.682Z",
-    "balanceBtc": 68200.00692711,
-    "nTx": 175,
     "deltaBtc": 0
   },
   {
@@ -119995,6 +119971,30 @@
     "address": "3LYJfcfHPXYJreMsASk2jkn69LWEYKzexb",
     "label": "Binance Cold #3",
     "timestamp": "2026-12-31T03:46:35.837Z",
+    "balanceBtc": 68200.00618554,
+    "nTx": 178,
+    "deltaBtc": 0
+  },
+  {
+    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+    "label": "Binance Cold #1",
+    "timestamp": "2026-12-31T04:01:30.234Z",
+    "balanceBtc": 0.03974393,
+    "nTx": 5616,
+    "deltaBtc": 0
+  },
+  {
+    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
+    "label": "Binance Cold #2",
+    "timestamp": "2026-12-31T04:01:30.428Z",
+    "balanceBtc": 0,
+    "nTx": 738,
+    "deltaBtc": 0
+  },
+  {
+    "address": "3LYJfcfHPXYJreMsASk2jkn69LWEYKzexb",
+    "label": "Binance Cold #3",
+    "timestamp": "2026-12-31T04:01:30.614Z",
     "balanceBtc": 68200.00618554,
     "nTx": 178,
     "deltaBtc": 0

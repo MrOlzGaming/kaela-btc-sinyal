@@ -6678,5 +6678,35 @@
     "type": "whale-daily",
     "date": "2026-12-31T16:01:13.952Z",
     "content": "🟨 🐋 REKAP WHALE HARIAN — 2027-01-01\n2 transaksi besar (>=1000 BTC) ke-konfirmasi dalam ~24 jam terakhir.\nTotal: 1.420,95 BTC berpindah (~$70,569,394 / ~Rp1.305.436.310.135)\nTerbesar: 1.069,74 BTC dalam 1 transaksi.\n\n⚪ Gak teridentifikasi: 2 transaksi (bukan berarti pasti wallet biasa -- ada exchange yang gak ke-cluster WalletExplorer, lihat metodologi).\n\n⚠️ Rekap on-chain 24 jam terakhir, BUKAN real-time -- konfirmasi blockchain bisa telat beberapa jam dari kejadian aslinya. Bukan ajakan aksi apapun.\n🔗 https://kaela-btc-sinyal.netlify.app"
+  },
+  {
+    "type": "report-daily",
+    "date": "2026-12-31T23:15:52.400Z",
+    "content": "🟪 📊 Bloomberg Mini — Update BTC — 2027-01-01\nHarga sekarang: $49,312.27 (📈 +2.6% dari kemarin)\n⏳ Halving berikutnya: 469 hari lagi (~2028-04-13)\n⛓️ MVRV: 1.00 (Undervalued / capitulation)\n⛓️ Puell Multiple: 0.58 (Normal)\n⛏️ Biaya produksi BTC (perkiraan): ~$51rb listrik / ~$72rb all-in -- harga 0,96x biaya listrik, di bawah biaya LISTRIK -- penambang rata2 rugi tiap BTC (zona stres ekstrem, kayak pas halving 2020)\n   (kisaran listrik $35rb-$90rb tergantung mesin & tarif; hashrate 965 EH/s, ~452 BTC/hari)\n\n💵 DXY: 107.4 (MENGUAT)\n🏦 Fed Funds Rate: 4.14% -- DINAIKKAN (26 bps / 90 hari)\n📊 Yield Curve 10Y-2Y: 0.23 (normal)\n🛢️ Minyak WTI: $80.9/barel (STABIL)\n🧭 Regime: The Fed HAWKISH + dolar menguat -- historis headwind BARENGAN buat BTC dan Emas.\n\n🔗 https://kaela-btc-sinyal.netlify.app"
+  },
+  {
+    "type": "report-monthly",
+    "date": "2026-12-31T23:15:52.400Z",
+    "content": "🟪 📊 Bloomberg Mini — 🗓️ Laporan Bulanan BTC — 2027-01\nHarga: $49,312.27 (📉 -17.3% dari bulan lalu)\n⏳ Halving berikutnya: 469 hari lagi (~2028-04-13)\n\n🔗 https://kaela-btc-sinyal.netlify.app"
+  },
+  {
+    "type": "report-yearly",
+    "date": "2026-12-31T23:15:52.400Z",
+    "content": "🟪 📊 Bloomberg Mini — 📅 Laporan Tahunan BTC — 2027\nHarga: $49,312.27 (📉 -44.3% dari tahun lalu)\n⏳ Halving berikutnya: 469 hari lagi (~2028-04-13)\n\n🔗 https://kaela-btc-sinyal.netlify.app"
+  },
+  {
+    "type": "report-daily-gold",
+    "date": "2026-12-31T23:15:52.400Z",
+    "content": "🟪 📊 Bloomberg Mini — 🟡 Update XAU/Emas — 2027-01-01\nHarga sekarang: $3,558.22/oz (≈Rp65.822.155) atau $114.4/gram (≈Rp2.116.231) (📈 +0.9% dari kemarin)\n💵 DXY: 107.4 (MENGUAT)\n🏦 Fed Funds Rate: 4.14% -- DINAIKKAN (26 bps / 90 hari)\n📉 Real Yield 10Y: 2.90% (STABIL)\n📊 Yield Curve 10Y-2Y: 0.23 (normal)\n🛢️ Minyak WTI: $80.9/barel (STABIL)\n🧭 Regime: The Fed HAWKISH + dolar menguat -- historis headwind BARENGAN buat BTC dan Emas.\n\n🔗 https://kaela-btc-sinyal.netlify.app"
+  },
+  {
+    "type": "report-monthly-gold",
+    "date": "2026-12-31T23:15:52.400Z",
+    "content": "🟪 📊 Bloomberg Mini — 🟡 🗓️ Laporan Bulanan Emas — 2027-01\nHarga: $3,558.22/oz (≈Rp65.822.155) atau $114.4/gram (≈Rp2.116.231) (📉 -1.6% dari bulan lalu)\n\n🔗 https://kaela-btc-sinyal.netlify.app"
+  },
+  {
+    "type": "report-yearly-gold",
+    "date": "2026-12-31T23:15:52.400Z",
+    "content": "🟪 📊 Bloomberg Mini — 🟡 📅 Laporan Tahunan Emas — 2026\nHarga: $3,558.22/oz (≈Rp65.822.155) atau $114.4/gram (≈Rp2.116.231) (📉 -18.4% dari tahun lalu)\n\n🔗 https://kaela-btc-sinyal.netlify.app"
   }
 ]

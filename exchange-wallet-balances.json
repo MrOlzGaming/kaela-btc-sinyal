@@ -2,14 +2,6 @@
   {
     "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
     "label": "Binance Cold #1",
-    "timestamp": "2026-10-28T06:03:27.702Z",
-    "balanceBtc": 248597.59296263,
-    "nTx": 5597,
-    "deltaBtc": 0
-  },
-  {
-    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
-    "label": "Binance Cold #1",
     "timestamp": "2026-10-28T06:18:24.935Z",
     "balanceBtc": 248597.59296263,
     "nTx": 5597,
@@ -136,14 +128,6 @@
     "deltaBtc": 0
   },
   {
-    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
-    "label": "Binance Cold #2",
-    "timestamp": "2026-10-28T10:03:26.592Z",
-    "balanceBtc": 180723.13437216,
-    "nTx": 618,
-    "deltaBtc": 0
-  },
-  {
     "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
     "label": "Binance Cold #1",
     "timestamp": "2026-10-28T10:18:25.045Z",
@@ -173,14 +157,6 @@
     "timestamp": "2026-10-28T10:33:30.566Z",
     "balanceBtc": 180723.13437216,
     "nTx": 618,
-    "deltaBtc": 0
-  },
-  {
-    "address": "3LYJfcfHPXYJreMsASk2jkn69LWEYKzexb",
-    "label": "Binance Cold #3",
-    "timestamp": "2026-10-28T10:33:30.855Z",
-    "balanceBtc": 68200.00692711,
-    "nTx": 175,
     "deltaBtc": 0
   },
   {
@@ -119995,6 +119971,30 @@
     "address": "3LYJfcfHPXYJreMsASk2jkn69LWEYKzexb",
     "label": "Binance Cold #3",
     "timestamp": "2026-12-31T14:01:35.516Z",
+    "balanceBtc": 68200.00618554,
+    "nTx": 178,
+    "deltaBtc": 0
+  },
+  {
+    "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+    "label": "Binance Cold #1",
+    "timestamp": "2026-12-31T14:16:30.226Z",
+    "balanceBtc": 0.03974393,
+    "nTx": 5616,
+    "deltaBtc": 0
+  },
+  {
+    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
+    "label": "Binance Cold #2",
+    "timestamp": "2026-12-31T14:16:30.417Z",
+    "balanceBtc": 0,
+    "nTx": 738,
+    "deltaBtc": 0
+  },
+  {
+    "address": "3LYJfcfHPXYJreMsASk2jkn69LWEYKzexb",
+    "label": "Binance Cold #3",
+    "timestamp": "2026-12-31T14:16:30.615Z",
     "balanceBtc": 68200.00618554,
     "nTx": 178,
     "deltaBtc": 0

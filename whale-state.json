@@ -1,5 +1,5 @@
 {
-  "lastProcessedHeight": 982502,
+  "lastProcessedHeight": 982504,
   "lastDigest": {
     "dateKey": "2027-01-01",
     "totalBtc": 1420.95288751,
@@ -292,6 +292,31 @@
       },
       {
         "totalBtc": 404.10998436,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 951.60352118,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 378.14598517,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 7028.00128721,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 1130.8201585,
+        "direction": null,
+        "exchange": null
+      },
+      {
+        "totalBtc": 1130.82094291,
         "direction": null,
         "exchange": null
       }

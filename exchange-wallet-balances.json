@@ -216,14 +216,6 @@
     "deltaBtc": 0
   },
   {
-    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
-    "label": "Binance Cold #2",
-    "timestamp": "2026-10-28T17:33:25.003Z",
-    "balanceBtc": 180723.13437216,
-    "nTx": 618,
-    "deltaBtc": 0
-  },
-  {
     "address": "3LYJfcfHPXYJreMsASk2jkn69LWEYKzexb",
     "label": "Binance Cold #3",
     "timestamp": "2026-10-28T17:33:25.199Z",
@@ -119997,6 +119989,14 @@
     "timestamp": "2027-01-01T10:46:26.698Z",
     "balanceBtc": 68200.00618554,
     "nTx": 178,
+    "deltaBtc": 0
+  },
+  {
+    "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
+    "label": "Binance Cold #2",
+    "timestamp": "2027-01-01T11:31:31.697Z",
+    "balanceBtc": 0,
+    "nTx": 738,
     "deltaBtc": 0
   }
 ]

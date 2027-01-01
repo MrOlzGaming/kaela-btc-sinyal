@@ -530,10 +530,11 @@
   {
     "dateKey": "2027-01-02",
     "poolCounts": {
-      "F2Pool": 1,
+      "F2Pool": 2,
       "AntPool": 2,
       "unidentified": 1,
-      "Foundry USA": 1
+      "Foundry USA": 1,
+      "Luxor": 1
     }
   }
 ]

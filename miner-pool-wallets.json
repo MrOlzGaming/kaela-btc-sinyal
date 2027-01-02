@@ -30,16 +30,16 @@
   "37jKPSmbEGwgfacCr2nayn1wTaqMAbA94Z": {
     "pool": "AntPool",
     "firstSeenAt": "2026-09-13T05:49:45.477Z",
-    "blockCount": 1239,
-    "totalReceivedBtc": 0.006764939999999878,
-    "lastSeenAt": "2027-01-02T08:16:17.780Z"
+    "blockCount": 1240,
+    "totalReceivedBtc": 0.006770399999999878,
+    "lastSeenAt": "2027-01-02T08:31:01.915Z"
   },
   "39C7fxSzEACPjM78Z7xdPxhf7mKxJwvfMJ": {
     "pool": "AntPool",
     "firstSeenAt": "2026-09-13T05:49:45.477Z",
-    "blockCount": 1239,
-    "totalReceivedBtc": 3894.8838694799956,
-    "lastSeenAt": "2027-01-02T08:16:17.780Z"
+    "blockCount": 1240,
+    "totalReceivedBtc": 3898.0169708699955,
+    "lastSeenAt": "2027-01-02T08:31:01.915Z"
   },
   "3K9KZZPB8NRwZVP5wNKX4VYhnswrJxpgZ4": {
     "pool": "Luxor",
@@ -58,44 +58,44 @@
   "1PuJjnF476W3zXfVYmJfGnouzFDAXakkL4": {
     "pool": "ViaBTC",
     "firstSeenAt": "2026-09-13T06:05:30.452Z",
-    "blockCount": 545,
-    "totalReceivedBtc": 1713.487729269999,
-    "lastSeenAt": "2027-01-02T06:46:09.634Z"
+    "blockCount": 546,
+    "totalReceivedBtc": 1716.6183812399988,
+    "lastSeenAt": "2027-01-02T08:31:12.755Z"
   },
   "bc1q2824ekxc6ewypfpzv64h69frnx9dx6rsgek6ec": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-09-13T09:03:11.492Z",
-    "blockCount": 135,
-    "totalReceivedBtc": 102.04291770999995,
-    "lastSeenAt": "2027-01-02T04:16:09.131Z"
+    "blockCount": 136,
+    "totalReceivedBtc": 102.67769745999996,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "bc1qztuue9qkmj48zhwxww6rzqm3caz7xtg7kudnv2": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-09-13T09:03:11.492Z",
-    "blockCount": 142,
-    "totalReceivedBtc": 51.960317660000015,
-    "lastSeenAt": "2027-01-02T04:16:09.131Z"
+    "blockCount": 143,
+    "totalReceivedBtc": 52.29593729000001,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "bc1qpqjh2zlwplafa6x5s0fgjr2vcqclhmeslpfcax": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-09-13T09:03:11.492Z",
-    "blockCount": 142,
-    "totalReceivedBtc": 34.48546739,
-    "lastSeenAt": "2027-01-02T04:16:09.131Z"
+    "blockCount": 143,
+    "totalReceivedBtc": 34.66165177,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "bc1q7ur9nh720up3syvhnmgtl7s885lnvffn8nkjry": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-09-13T09:03:11.492Z",
-    "blockCount": 137,
-    "totalReceivedBtc": 18.051162019999996,
-    "lastSeenAt": "2027-01-02T04:16:09.131Z"
+    "blockCount": 138,
+    "totalReceivedBtc": 18.159595359999997,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "bc1q7fkekg66yly2ynaew7t9gdvt8cut0p0drzf2q4": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-09-13T09:03:11.492Z",
-    "blockCount": 138,
-    "totalReceivedBtc": 15.298494169999998,
-    "lastSeenAt": "2027-01-02T04:16:09.131Z"
+    "blockCount": 139,
+    "totalReceivedBtc": 15.380670279999999,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "1LgGeuNU4ttigpJNdnqNdmiwVMfMUET894": {
     "pool": "OCEAN",
@@ -121,16 +121,16 @@
   "bc1q69w48p75slf0tucyus3kvcxywjv779ley5gj5m": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-09-13T09:03:11.492Z",
-    "blockCount": 126,
-    "totalReceivedBtc": 9.175107859999995,
-    "lastSeenAt": "2027-01-01T10:46:07.858Z"
+    "blockCount": 127,
+    "totalReceivedBtc": 9.297932459999995,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "bc1qp7rr6lwc0lesf7gku7e6tlj987stesavjlpemlrl3zj720zgm9gsxvyerj": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-09-13T09:03:11.492Z",
-    "blockCount": 141,
-    "totalReceivedBtc": 17.453322600000003,
-    "lastSeenAt": "2027-01-02T04:16:09.131Z"
+    "blockCount": 142,
+    "totalReceivedBtc": 17.580538480000005,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "bc1qh9rhekcgdmulrvxvhwfjpr9qejz4nahn8lf49v": {
     "pool": "OCEAN",
@@ -170,16 +170,16 @@
   "bc1qv8hsc39xry6vuqac2w8uqsujd24y5en4vtayhhe0lwtnxudpx77syezqrl": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-09-13T09:03:11.492Z",
-    "blockCount": 80,
-    "totalReceivedBtc": 4.31007412,
-    "lastSeenAt": "2027-01-01T04:31:01.512Z"
+    "blockCount": 81,
+    "totalReceivedBtc": 4.3929573500000005,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "37dvwZZoT3D7RXpTCpN2yKzMmNs2i2Fd1n": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-09-13T09:03:11.492Z",
-    "blockCount": 142,
-    "totalReceivedBtc": 59.510117879999996,
-    "lastSeenAt": "2027-01-02T04:16:09.131Z"
+    "blockCount": 143,
+    "totalReceivedBtc": 60.070006899999996,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "3QmwRxUVQSobeKnNWSjtYmRbU2uxYQzRrG": {
     "pool": "WhitePool",
@@ -205,9 +205,9 @@
   "bc1q42yed7flsh90kdzq0wu2mqjvah8rd6gfj67vhnu32gawedvjt39qqv5pcz": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-09-13T09:46:51.623Z",
-    "blockCount": 73,
-    "totalReceivedBtc": 3.890189489999999,
-    "lastSeenAt": "2026-12-31T23:46:12.481Z"
+    "blockCount": 74,
+    "totalReceivedBtc": 3.971605989999999,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "bc1qjena63hace2unvhsj6g599w6eh0ns2anl760ef": {
     "pool": "OCEAN",
@@ -863,9 +863,9 @@
   "bc1qtm7ye0wm085hhv88japwkalmwkt3amec5z9c7a3unv05tfg6y2pstr3xfz": {
     "pool": "Foundry USA",
     "firstSeenAt": "2026-09-23T14:31:28.145Z",
-    "blockCount": 1092,
-    "totalReceivedBtc": 3433.9071052299973,
-    "lastSeenAt": "2027-01-02T08:16:22.006Z"
+    "blockCount": 1094,
+    "totalReceivedBtc": 3440.1648680799976,
+    "lastSeenAt": "2027-01-02T08:31:16.553Z"
   },
   "1JcVxwmkgAzaf1aF5WyqtjiRsoUQ2Zr61o": {
     "pool": "OCEAN",
@@ -1682,16 +1682,16 @@
   "bc1qzk8vs4p3skr75nskpqyh4f9l0z3hmqd2u4tvpu": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-12-25T13:16:27.283Z",
-    "blockCount": 34,
-    "totalReceivedBtc": 11.142860339999999,
-    "lastSeenAt": "2027-01-02T04:16:09.131Z"
+    "blockCount": 35,
+    "totalReceivedBtc": 11.505778139999999,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "bc1qzfrtdupxf29vqxpxmxqctpg8wlcma2n780sp4jcr7457ypv25mtq34f9cm": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-12-25T13:16:27.283Z",
-    "blockCount": 23,
-    "totalReceivedBtc": 2.15508388,
-    "lastSeenAt": "2027-01-02T04:16:09.131Z"
+    "blockCount": 24,
+    "totalReceivedBtc": 2.2370920699999997,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "3BZjdPNmWfwc7uB7D1enM2vSEzppjiHGnp": {
     "pool": "OCEAN",
@@ -1710,9 +1710,9 @@
   "bc1qvh7gx76j6vlv64jvsc2vj75r3lxnmgygjx8mau": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-12-25T14:46:39.700Z",
-    "blockCount": 17,
-    "totalReceivedBtc": 1.51171188,
-    "lastSeenAt": "2027-01-01T10:46:07.858Z"
+    "blockCount": 18,
+    "totalReceivedBtc": 1.62409664,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "bc1q76nk7ldzdl4nnpthlwlzwyeetfc6c6khcx7sew": {
     "pool": "OCEAN",
@@ -1752,9 +1752,9 @@
   "16WwpaHjwx63L64tLXAH1fMAKeWg3ZgpRw": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-12-26T06:31:14.937Z",
-    "blockCount": 10,
-    "totalReceivedBtc": 0.70598462,
-    "lastSeenAt": "2027-01-01T04:31:01.512Z"
+    "blockCount": 11,
+    "totalReceivedBtc": 0.79882824,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "bc1qzgdfuggx5thtay3a0eg50dddc9tqvcytvy49ae": {
     "pool": "OCEAN",
@@ -1773,9 +1773,9 @@
   "bc1ql9m35uqydmm8n8jwg5y6myr4lm255tucjwjwl8": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-12-26T18:46:11.216Z",
-    "blockCount": 7,
-    "totalReceivedBtc": 0.54315337,
-    "lastSeenAt": "2026-12-31T23:46:12.481Z"
+    "blockCount": 8,
+    "totalReceivedBtc": 0.62597949,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "bc1qkynrtnanggvhsuazahyzcrueat2vlu625ryyym": {
     "pool": "OCEAN",
@@ -1801,9 +1801,9 @@
   "bc1qcclke6fpanygpd8mqsrvmzvd6k5l4ge3u8zhup": {
     "pool": "OCEAN",
     "firstSeenAt": "2026-12-27T06:01:16.229Z",
-    "blockCount": 7,
-    "totalReceivedBtc": 0.60127938,
-    "lastSeenAt": "2026-12-31T23:46:12.481Z"
+    "blockCount": 8,
+    "totalReceivedBtc": 0.6831225000000001,
+    "lastSeenAt": "2027-01-02T08:31:13.112Z"
   },
   "3NwAtXhvfJ8Vz5xzwuZ2DTuUv6CGuELWa1": {
     "pool": "OCEAN",
